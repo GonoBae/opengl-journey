@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>13-performance</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  13</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">같은 장면을 더 적은 비용으로 그린다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">성능 활동 계획 · 아래 막대 길이는 개념 예시이며 실제 측정값이 아님</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<text x="56" y="235" font-size="27" fill="#2563eb" font-weight="700" text-anchor="start">물체마다 그리기 호출</text>
+<polygon points="80,320 132,320 132,372 80,372" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="80,320 98.2,304.4 150.2,304.4 132,320" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="132,320 150.2,304.4 150.2,356.4 132,372" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="106" y1="386" x2="106" y2="424" stroke="#2563eb" stroke-width="3"/>
+<polygon points="106,424 100.345448056554,412.2941876694152 111.654551943446,412.2941876694152" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<polygon points="200,320 252,320 252,372 200,372" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="200,320 218.2,304.4 270.2,304.4 252,320" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="252,320 270.2,304.4 270.2,356.4 252,372" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="226" y1="386" x2="226" y2="424" stroke="#2563eb" stroke-width="3"/>
+<polygon points="226,424 220.345448056554,412.2941876694152 231.654551943446,412.2941876694152" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<polygon points="320,320 372,320 372,372 320,372" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="320,320 338.2,304.4 390.2,304.4 372,320" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="372,320 390.2,304.4 390.2,356.4 372,372" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="346" y1="386" x2="346" y2="424" stroke="#2563eb" stroke-width="3"/>
+<polygon points="346,424 340.345448056554,412.2941876694152 351.654551943446,412.2941876694152" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<polygon points="80,465 132,465 132,517 80,517" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="80,465 98.2,449.4 150.2,449.4 132,465" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="132,465 150.2,449.4 150.2,501.4 132,517" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="106" y1="531" x2="106" y2="569" stroke="#2563eb" stroke-width="3"/>
+<polygon points="106,569 100.345448056554,557.2941876694152 111.654551943446,557.2941876694152" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<polygon points="200,465 252,465 252,517 200,517" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="200,465 218.2,449.4 270.2,449.4 252,465" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="252,465 270.2,449.4 270.2,501.4 252,517" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="226" y1="531" x2="226" y2="569" stroke="#2563eb" stroke-width="3"/>
+<polygon points="226,569 220.345448056554,557.2941876694152 231.654551943446,557.2941876694152" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<polygon points="320,465 372,465 372,517 320,517" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="320,465 338.2,449.4 390.2,449.4 372,465" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="372,465 390.2,449.4 390.2,501.4 372,517" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="346" y1="531" x2="346" y2="569" stroke="#2563eb" stroke-width="3"/>
+<polygon points="346,569 340.345448056554,557.2941876694152 351.654551943446,557.2941876694152" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="56" y="610" font-size="25" fill="#586b80" font-weight="400" text-anchor="start">호출 수 증가</text>
+<text x="520" y="235" font-size="27" fill="#008b83" font-weight="700" text-anchor="start">같은 메시를 묶어 그리기</text>
+<polygon points="540,320 592,320 592,372 540,372" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="540,320 558.2,304.4 610.2,304.4 592,320" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="592,320 610.2,304.4 610.2,356.4 592,372" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="645,320 697,320 697,372 645,372" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="645,320 663.2,304.4 715.2,304.4 697,320" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="697,320 715.2,304.4 715.2,356.4 697,372" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="750,320 802,320 802,372 750,372" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="750,320 768.2,304.4 820.2,304.4 802,320" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="802,320 820.2,304.4 820.2,356.4 802,372" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="540,465 592,465 592,517 540,517" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="540,465 558.2,449.4 610.2,449.4 592,465" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="592,465 610.2,449.4 610.2,501.4 592,517" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="645,465 697,465 697,517 645,517" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="645,465 663.2,449.4 715.2,449.4 697,465" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="697,465 715.2,449.4 715.2,501.4 697,517" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="750,465 802,465 802,517 750,517" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="750,465 768.2,449.4 820.2,449.4 802,465" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="802,465 820.2,449.4 820.2,501.4 802,517" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="538" y1="555" x2="840" y2="555" stroke="#008b83" stroke-width="3"/>
+<line x1="689" y1="555" x2="689" y2="588" stroke="#008b83" stroke-width="3"/>
+<polygon points="689,588 683.345448056554,576.2941876694152 694.654551943446,576.2941876694152" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="540" y="630" font-size="24" fill="#008b83" font-weight="700" text-anchor="start">인스턴싱: 여러 Transform</text>
+<text x="985" y="235" font-size="27" fill="#2563eb" font-weight="700" text-anchor="start">같은 조건에서 비교</text>
+<text x="985" y="330" font-size="23" fill="#2563eb" font-weight="700" text-anchor="start">변경 전</text>
+<rect x="985" y="355" width="285" height="40" rx="0" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="985" y="450" font-size="23" fill="#008b83" font-weight="700" text-anchor="start">변경 후</text>
+<rect x="985" y="475" width="170" height="40" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<text x="985" y="585" font-size="24" fill="#15263c" font-weight="700" text-anchor="start">CPU / GPU 시간</text>
+<text x="985" y="627" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">품질과 누락 여부도 확인</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">물체 수·해상도·VSync·하드웨어를 기록한다. 컬링·LOD·안티앨리어싱은 하나씩 바꾸며 비교한다.</text></g></svg>

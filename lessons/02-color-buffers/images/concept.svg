@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>02-color-buffers</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  02</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">그린 뒤에 보여 주는 더블 버퍼링</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">glClearColor = 색 설정  /  glClear = 실제 채우기  /  swap = 표시 전환</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<text x="56" y="239" font-size="28" fill="#15263c" font-weight="700" text-anchor="start">1  SWAP 이전</text>
+<text x="832" y="239" font-size="28" fill="#15263c" font-weight="700" text-anchor="start">2  SWAP 이후</text>
+<text x="56" y="290" font-size="23" fill="#2563eb" font-weight="700" text-anchor="start">FRONT · 현재 표시</text>
+<text x="56" y="507" font-size="23" fill="#008b83" font-weight="700" text-anchor="start">BACK · 작업 공간</text>
+<text x="832" y="290" font-size="23" fill="#2563eb" font-weight="700" text-anchor="start">FRONT · 현재 표시</text>
+<text x="832" y="507" font-size="23" fill="#008b83" font-weight="700" text-anchor="start">BACK · 작업 공간</text>
+<rect x="56" y="308" width="490" height="160" rx="12" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="58" y="310" width="486" height="34" rx="0" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<circle cx="73" cy="326" r="4" fill="#e34a52"/>
+<circle cx="88" cy="326" r="4" fill="#d18b16"/>
+<text x="105" y="333" font-size="16" fill="#586b80" font-weight="400" text-anchor="start">이전 완성 화면</text>
+<rect x="68" y="354" width="466" height="102" rx="0" fill="#2563eb" stroke="none" stroke-width="2"/>
+<rect x="56" y="525" width="490" height="160" rx="12" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="58" y="527" width="486" height="34" rx="0" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<circle cx="73" cy="543" r="4" fill="#e34a52"/>
+<circle cx="88" cy="543" r="4" fill="#d18b16"/>
+<text x="105" y="550" font-size="16" fill="#586b80" font-weight="400" text-anchor="start">glClear로 빨강 채우기</text>
+<rect x="68" y="571" width="466" height="102" rx="0" fill="#e34a52" stroke="none" stroke-width="2"/>
+<rect x="832" y="308" width="490" height="160" rx="12" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="834" y="310" width="486" height="34" rx="0" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<circle cx="849" cy="326" r="4" fill="#e34a52"/>
+<circle cx="864" cy="326" r="4" fill="#d18b16"/>
+<text x="881" y="333" font-size="16" fill="#586b80" font-weight="400" text-anchor="start">새로 완성한 빨간 화면</text>
+<rect x="844" y="354" width="466" height="102" rx="0" fill="#e34a52" stroke="none" stroke-width="2"/>
+<rect x="832" y="525" width="490" height="160" rx="12" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="834" y="527" width="486" height="34" rx="0" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<circle cx="849" cy="543" r="4" fill="#e34a52"/>
+<circle cx="864" cy="543" r="4" fill="#d18b16"/>
+<text x="881" y="550" font-size="16" fill="#586b80" font-weight="400" text-anchor="start">다음 프레임에 다시 그리기</text>
+<rect x="844" y="571" width="466" height="102" rx="0" fill="#dce5ee" stroke="none" stroke-width="2"/>
+<text x="1077" y="628" font-size="22" fill="#586b80" font-weight="400" text-anchor="middle">내용 보존을 가정하지 않음</text>
+<line x1="559" y1="607" x2="816" y2="397" stroke="#e34a52" stroke-width="5"/>
+<polygon points="816,397 810.5133804521505,408.7854573919367 803.3575966795759,400.0281410607383" fill="#e34a52" stroke="#e34a52" stroke-width="1"/>
+<text x="692" y="317" font-size="27" fill="#008b83" font-weight="700" text-anchor="middle">SWAP</text>
+<text x="691" y="351" font-size="21" fill="#586b80" font-weight="400" text-anchor="middle">역할 교환</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">그리는 중간 과정 대신 완성된 결과를 표시한다. VSync는 표시 시점에 관한 별도 개념이다.</text></g></svg>

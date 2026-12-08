@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>00-setup</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  00</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">CMake는 빌드를 준비한다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">선택한 학습 코드 → 컴파일 → 링크 → 실행 파일</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="218" width="365" height="104" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="218" width="6" height="104" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="78" y="257" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">루트 CMakeLists.txt</text>
+<text x="78" y="294" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">공통 설정 · LESSON 선택</text>
+<rect x="56" y="372" width="365" height="104" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="372" width="6" height="104" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="78" y="411" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">02 / CMakeLists.txt</text>
+<text x="78" y="448" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">실행 타깃에 src/main.cpp 등록</text>
+<line x1="238" y1="322" x2="238" y2="370" stroke="#2563eb" stroke-width="3"/>
+<polygon points="238,370 232.345448056554,358.2941876694152 243.654551943446,358.2941876694152" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="262" y="354" font-size="19" fill="#008b83" font-weight="400" text-anchor="start">add_subdirectory</text>
+<rect x="510" y="235" width="248" height="70" rx="12" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="634" y="279" font-size="24" fill="#586b80" font-weight="400" text-anchor="middle">00-setup</text>
+<rect x="788" y="235" width="248" height="70" rx="12" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="912" y="279" font-size="24" fill="#586b80" font-weight="400" text-anchor="middle">01-window</text>
+<rect x="1066" y="235" width="248" height="70" rx="12" fill="#edf4fc" stroke="#008b83" stroke-width="2"/>
+<text x="1190" y="279" font-size="24" fill="#008b83" font-weight="700" text-anchor="middle">02-color</text>
+<text x="514" y="350" font-size="27" fill="#008b83" font-weight="700" text-anchor="start">-DLESSON=02-color-buffers</text>
+<text x="514" y="394" font-size="24" fill="#586b80" font-weight="400" text-anchor="start">-B 는 빌드 결과를 저장할 폴더</text>
+<text x="514" y="434" font-size="24" fill="#586b80" font-weight="400" text-anchor="start">LESSON은 이 프로젝트가 만든 선택 변수</text>
+<rect x="56" y="554" width="262" height="110" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="554" width="6" height="110" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="78" y="593" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">main.cpp</text>
+<text x="78" y="630" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">소스 코드</text>
+<rect x="398" y="554" width="262" height="110" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="398" y="554" width="6" height="110" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="420" y="593" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">오브젝트 파일</text>
+<text x="420" y="630" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">컴파일 결과</text>
+<rect x="740" y="554" width="262" height="110" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="740" y="554" width="6" height="110" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="762" y="593" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">링커</text>
+<text x="762" y="630" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">필요한 라이브러리 연결</text>
+<rect x="1082" y="554" width="262" height="110" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="1082" y="554" width="6" height="110" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="1104" y="593" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">실행 파일</text>
+<text x="1104" y="630" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">opengl_journey</text>
+<line x1="326" y1="608" x2="388" y2="608" stroke="#2563eb" stroke-width="3"/>
+<polygon points="388,608 376.2941876694152,613.654551943446 376.2941876694152,602.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<line x1="668" y1="608" x2="730" y2="608" stroke="#2563eb" stroke-width="3"/>
+<polygon points="730,608 718.2941876694152,613.654551943446 718.2941876694152,602.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<line x1="1010" y1="608" x2="1072" y2="608" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1072,608 1060.2941876694151,613.654551943446 1060.2941876694151,602.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="342" y="585" font-size="17" fill="#586b80" font-weight="400" text-anchor="start">컴파일</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">구성은 빌드 설명서를 만드는 일. 실제 컴파일은 cmake --build에서 진행한다.</text></g></svg>

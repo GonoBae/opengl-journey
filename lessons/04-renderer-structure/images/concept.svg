@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>04-renderer-structure</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  04</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">파일을 나누기 전에 책임을 나눈다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">삼각형이 동작한 다음, 반복되는 역할부터 클래스와 자원 수명으로 정리 · 예정 단계</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="510" y="212" width="380" height="90" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="510" y="212" width="6" height="90" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="532" y="251" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">Application</text>
+<text x="532" y="288" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">시작 · 반복 · 종료</text>
+<rect x="145" y="370" width="380" height="90" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="145" y="370" width="6" height="90" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="167" y="409" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">Window</text>
+<text x="167" y="446" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">창과 이벤트</text>
+<rect x="875" y="370" width="380" height="90" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="875" y="370" width="6" height="90" rx="3" fill="#008b83" stroke="none" stroke-width="2"/>
+<text x="897" y="409" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">Renderer</text>
+<text x="897" y="446" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">그리기 호출과 상태</text>
+<line x1="560" y1="305" x2="338" y2="367" stroke="#2563eb" stroke-width="3"/>
+<polygon points="338,367 347.75338707461754,358.40515034612685 350.7953796480658,369.29744633492555" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<line x1="840" y1="305" x2="1064" y2="367" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1064,367 1051.2099723793333,369.3270568240989 1054.2267451059874,358.42774890844527" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="750" y="535" width="280" height="90" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="750" y="535" width="6" height="90" rx="3" fill="#008b83" stroke="none" stroke-width="2"/>
+<text x="772" y="574" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">ShaderProgram</text>
+<text x="772" y="611" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">셰이더 자원</text>
+<rect x="1060" y="535" width="280" height="90" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="1060" y="535" width="6" height="90" rx="3" fill="#008b83" stroke="none" stroke-width="2"/>
+<text x="1082" y="574" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">Mesh</text>
+<text x="1082" y="611" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">정점·인덱스 자원</text>
+<line x1="1000" y1="463" x2="890" y2="532" stroke="#008b83" stroke-width="3"/>
+<polygon points="890,532 896.9116355108201,520.9895824527146 902.9210978816026,530.5698847829475" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<line x1="1130" y1="463" x2="1200" y2="532" stroke="#008b83" stroke-width="3"/>
+<polygon points="1200,532 1187.6939037965676,527.8095350816568 1195.6329118638369,519.755468926456" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="70" y="532" font-size="23" fill="#15263c" font-weight="700" text-anchor="start">종료 순서</text>
+<text x="70" y="576" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">GPU 자원 정리</text>
+<line x1="263" y1="583" x2="263" y2="611" stroke="#008b83" stroke-width="3"/>
+<polygon points="263,611 257.345448056554,599.2941876694152 268.654551943446,599.2941876694152" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="70" y="646" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">컨텍스트·창 제거</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">RAII로 자원 수명을 관리한다. GPU 자원 정리 중에는 적절한 컨텍스트가 살아 있어야 한다.</text></g></svg>

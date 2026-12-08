@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>14-qt-editor</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  14</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">렌더러에 편집 도구를 붙인다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">목표 화면의 개념도 · 아직 구현되지 않은 Qt 단계</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="220" width="1288" height="378" rx="14" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="220" width="1288" height="44" rx="0" fill="#15263c" stroke="none" stroke-width="2"/>
+<text x="80" y="250" font-size="22" fill="white" font-weight="400" text-anchor="start">OpenGL Journey Editor — 목표 레이아웃</text>
+<rect x="70" y="279" width="237" height="303" rx="0" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="89" y="317" font-size="23" fill="#15263c" font-weight="700" text-anchor="start">물체 목록</text>
+<rect x="82" y="340" width="211" height="47" rx="8" fill="#bfdbfe" stroke="none" stroke-width="2"/>
+<text x="98" y="371" font-size="22" fill="#2563eb" font-weight="700" text-anchor="start">Cube 01</text>
+<text x="98" y="418" font-size="21" fill="#586b80" font-weight="400" text-anchor="start">Camera</text>
+<text x="98" y="462" font-size="21" fill="#586b80" font-weight="400" text-anchor="start">Light</text>
+<rect x="323" y="279" width="633" height="303" rx="0" fill="#e6eef3" stroke="none" stroke-width="2"/>
+<text x="344" y="315" font-size="23" fill="#15263c" font-weight="700" text-anchor="start">OpenGL Viewport</text>
+<line x1="338" y1="400" x2="943" y2="400" stroke="#c4d4df" stroke-width="1"/>
+<line x1="338" y1="430" x2="943" y2="430" stroke="#c4d4df" stroke-width="1"/>
+<line x1="338" y1="460" x2="943" y2="460" stroke="#c4d4df" stroke-width="1"/>
+<line x1="338" y1="490" x2="943" y2="490" stroke="#c4d4df" stroke-width="1"/>
+<line x1="338" y1="520" x2="943" y2="520" stroke="#c4d4df" stroke-width="1"/>
+<line x1="338" y1="550" x2="943" y2="550" stroke="#c4d4df" stroke-width="1"/>
+<polygon points="582,389 687,389 687,494 582,494" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="582,389 618.75,357.5 723.75,357.5 687,389" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="687,389 723.75,357.5 723.75,462.5 687,494" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<rect x="972" y="279" width="357" height="303" rx="0" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="993" y="317" font-size="23" fill="#15263c" font-weight="700" text-anchor="start">Transform</text>
+<rect x="987" y="341" width="327" height="43" rx="5" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="998" y="369" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">Position   X  0   Y  0   Z  0</text>
+<rect x="987" y="398" width="327" height="43" rx="5" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="998" y="426" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">Rotation   X  0   Y  0   Z  0</text>
+<rect x="987" y="455" width="327" height="43" rx="5" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="998" y="483" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">Scale       X  1   Y  1   Z  1</text>
+<text x="90" y="667" font-size="26" fill="#2563eb" font-weight="700" text-anchor="start">속성 변경</text>
+<line x1="260" y1="659" x2="424" y2="659" stroke="#2563eb" stroke-width="3"/>
+<polygon points="424,659 412.2941876694152,664.654551943446 412.2941876694152,653.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="450" y="667" font-size="26" fill="#008b83" font-weight="700" text-anchor="start">장면 데이터</text>
+<line x1="648" y1="659" x2="840" y2="659" stroke="#008b83" stroke-width="3"/>
+<polygon points="840,659 828.2941876694152,664.654551943446 828.2941876694152,653.345448056554" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="868" y="667" font-size="26" fill="#2563eb" font-weight="700" text-anchor="start">update → paintGL</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">Qt가 이벤트 루프와 표시를 관리한다. GLFW의 while 루프와 swap을 위젯 안에 그대로 넣지 않는다.</text></g></svg>

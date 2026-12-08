@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>01-window-context</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  01</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">창과 컨텍스트는 역할이 다르다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">창은 표시 영역 · 컨텍스트는 OpenGL 상태와 자원을 관리하는 환경</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="227" width="420" height="108" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="227" width="6" height="108" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="78" y="266" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">glfwCreateWindow(...)</text>
+<text x="78" y="303" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">창 + OpenGL 컨텍스트 생성</text>
+<rect x="890" y="227" width="420" height="310" rx="12" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="892" y="229" width="416" height="34" rx="0" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<circle cx="907" cy="245" r="4" fill="#e34a52"/>
+<circle cx="922" cy="245" r="4" fill="#d18b16"/>
+<text x="939" y="252" font-size="16" fill="#586b80" font-weight="400" text-anchor="start">OpenGL Journey</text>
+<rect x="902" y="273" width="396" height="252" rx="0" fill="#e7edf4" stroke="none" stroke-width="2"/>
+<text x="1100" y="394" font-size="30" fill="#15263c" font-weight="700" text-anchor="middle">화면에 보이는 창</text>
+<rect x="510" y="418" width="320" height="230" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="510" y="418" width="6" height="230" rx="3" fill="#008b83" stroke="none" stroke-width="2"/>
+<text x="532" y="457" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">OpenGL Context</text>
+<text x="532" y="494" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">지우기 색 · 연결된 셰이더</text>
+<text x="534" y="535" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">버퍼 · 텍스처</text>
+<text x="534" y="582" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">깊이 검사 등 상태</text>
+<line x1="476" y1="281" x2="860" y2="281" stroke="#2563eb" stroke-width="3"/>
+<polygon points="860,281 848.2941876694152,286.654551943446 848.2941876694152,275.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<line x1="464" y1="335" x2="554" y2="412" stroke="#008b83" stroke-width="3"/>
+<polygon points="554,412 541.4293116716583,408.6867244377061 548.781312734035,400.0934764427204" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<rect x="56" y="470" width="390" height="110" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="470" width="6" height="110" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="78" y="509" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">현재 스레드</text>
+<text x="78" y="546" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">여기서 OpenGL 함수를 호출</text>
+<line x1="446" y1="525" x2="505" y2="525" stroke="#008b83" stroke-width="3"/>
+<polygon points="505,525 493.2941876694152,530.654551943446 493.2941876694152,519.345448056554" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="57" y="630" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">glfwMakeContextCurrent(window)</text>
+<line x1="830" y1="462" x2="886" y2="462" stroke="#586b80" stroke-width="3"/>
+<polygon points="886,462 874.2941876694152,467.654551943446 874.2941876694152,456.345448056554" fill="#586b80" stroke="#586b80" stroke-width="1"/>
+<text x="950" y="593" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">컨텍스트가 이 창과 연결됨</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">컨텍스트 생성과 선택은 별개. OpenGL 명령은 현재 스레드가 선택한 컨텍스트에 적용된다.</text></g></svg>

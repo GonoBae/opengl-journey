@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>07-image-workshop</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  07</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">사진을 열고, 바꾸고, 다시 저장한다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">이미지 활동 계획 · 원본 데이터와 화면에 적용한 효과를 구분하기</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<text x="56" y="235" font-size="27" fill="#2563eb" font-weight="700" text-anchor="start">1  불러오기</text>
+<rect x="56" y="270" width="340" height="235" rx="0" fill="#d9efff" stroke="#d7e1ea" stroke-width="2"/>
+<circle cx="314.4" cy="328.75" r="25.85" fill="#d18b16"/>
+<polygon points="56,505 175.0,340.5 277.0,505" fill="#008b83" stroke="none" stroke-width="3"/>
+<polygon points="192.0,505 311.0,375.75 396,505" fill="#66bcb1" stroke="none" stroke-width="3"/>
+<text x="56" y="548" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">파일 → CPU 픽셀 → GPU 텍스처</text>
+<line x1="413" y1="388" x2="495" y2="388" stroke="#2563eb" stroke-width="3"/>
+<polygon points="495,388 483.2941876694152,393.654551943446 483.2941876694152,382.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="520" y="235" font-size="27" fill="#008b83" font-weight="700" text-anchor="start">2  편집하기</text>
+<rect x="520" y="270" width="340" height="235" rx="0" fill="#f9dfbd" stroke="#d7e1ea" stroke-width="2"/>
+<circle cx="778.4" cy="328.75" r="25.85" fill="#e34a52"/>
+<polygon points="520,505 639.0,340.5 741.0,505" fill="#bc6064" stroke="none" stroke-width="3"/>
+<polygon points="656.0,505 775.0,375.75 860,505" fill="#e19e84" stroke="none" stroke-width="3"/>
+<text x="520" y="557" font-size="21" fill="#e34a52" font-weight="700" text-anchor="start">R</text>
+<line x1="565" y1="550" x2="830" y2="550" stroke="#d7e1ea" stroke-width="7"/>
+<line x1="565" y1="550" x2="745" y2="550" stroke="#e34a52" stroke-width="7"/>
+<circle cx="745" cy="550" r="7" fill="#e34a52"/>
+<text x="520" y="591" font-size="21" fill="#008b83" font-weight="700" text-anchor="start">G</text>
+<line x1="565" y1="584" x2="830" y2="584" stroke="#d7e1ea" stroke-width="7"/>
+<line x1="565" y1="584" x2="655" y2="584" stroke="#008b83" stroke-width="7"/>
+<circle cx="655" cy="584" r="7" fill="#008b83"/>
+<text x="520" y="625" font-size="21" fill="#2563eb" font-weight="700" text-anchor="start">B</text>
+<line x1="565" y1="618" x2="830" y2="618" stroke="#d7e1ea" stroke-width="7"/>
+<line x1="565" y1="618" x2="690" y2="618" stroke="#2563eb" stroke-width="7"/>
+<circle cx="690" cy="618" r="7" fill="#2563eb"/>
+<text x="520" y="659" font-size="21" fill="#586b80" font-weight="700" text-anchor="start">A</text>
+<line x1="565" y1="652" x2="830" y2="652" stroke="#d7e1ea" stroke-width="7"/>
+<line x1="565" y1="652" x2="775" y2="652" stroke="#586b80" stroke-width="7"/>
+<circle cx="775" cy="652" r="7" fill="#586b80"/>
+<line x1="882" y1="388" x2="960" y2="388" stroke="#008b83" stroke-width="3"/>
+<polygon points="960,388 948.2941876694152,393.654551943446 948.2941876694152,382.345448056554" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="985" y="235" font-size="27" fill="#2563eb" font-weight="700" text-anchor="start">3  결과 저장</text>
+<rect x="985" y="270" width="350" height="235" rx="0" fill="#f9dfbd" stroke="#d7e1ea" stroke-width="2"/>
+<circle cx="1251.0" cy="328.75" r="25.85" fill="#e34a52"/>
+<polygon points="985,505 1107.5,340.5 1212.5,505" fill="#bc6064" stroke="none" stroke-width="3"/>
+<polygon points="1125.0,505 1247.5,375.75 1335,505" fill="#e19e84" stroke="none" stroke-width="3"/>
+<text x="985" y="548" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">픽셀 읽기 → 선택 형식 저장</text>
+<text x="985" y="591" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">다시 열어 크기·색·알파 확인</text>
+<text x="56" y="620" font-size="24" fill="#15263c" font-weight="700" text-anchor="start">확대 · 회전 · 자르기</text>
+<text x="56" y="661" font-size="24" fill="#15263c" font-weight="700" text-anchor="start">필터 · 붓 · 이미지 합성</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">사진 읽기·쓰기는 파일 처리 코드가 맡고, 화면 색 계산과 효과는 셰이더로 실험한다.</text></g></svg>

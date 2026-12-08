@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>10-assets-scenes</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  10</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">에셋 하나를 여러 물체가 공유한다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">저장할 것은 GPU 번호가 아니라 다시 만들 수 있는 장면 데이터 · 예정 단계</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="225" width="350" height="110" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="225" width="6" height="110" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="78" y="264" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">model / texture 파일</text>
+<text x="78" y="301" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">상대 경로 또는 에셋 ID</text>
+<rect x="520" y="225" width="350" height="110" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="520" y="225" width="6" height="110" rx="3" fill="#008b83" stroke="none" stroke-width="2"/>
+<text x="542" y="264" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">자원 캐시</text>
+<text x="542" y="301" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">한 번 불러와 재사용</text>
+<line x1="410" y1="278" x2="514" y2="278" stroke="#2563eb" stroke-width="3"/>
+<polygon points="514,278 502.2941876694152,283.654551943446 502.2941876694152,272.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<polygon points="981,265 1035,265 1035,319 981,319" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="981,265 999.9,248.8 1053.9,248.8 1035,265" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1035,265 1053.9,248.8 1053.9,302.8 1035,319" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1096,265 1150,265 1150,319 1096,319" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1096,265 1114.9,248.8 1168.9,248.8 1150,265" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1150,265 1168.9,248.8 1168.9,302.8 1150,319" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1211,265 1265,265 1265,319 1211,319" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1211,265 1229.9,248.8 1283.9,248.8 1265,265" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1265,265 1283.9,248.8 1283.9,302.8 1265,319" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="875" y1="278" x2="960" y2="278" stroke="#008b83" stroke-width="3"/>
+<polygon points="960,278 948.2941876694152,283.654551943446 948.2941876694152,272.345448056554" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="990" y="369" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">서로 다른 Transform</text>
+<rect x="56" y="450" width="350" height="170" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="450" width="6" height="170" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="78" y="489" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">장면 데이터</text>
+<text x="78" y="526" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">에셋 ID · 위치 · 회전 · 크기</text>
+<text x="80" y="574" font-size="21" fill="#586b80" font-weight="400" text-anchor="start">재질 값 · 계층 관계</text>
+<rect x="520" y="450" width="350" height="170" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="520" y="450" width="6" height="170" rx="3" fill="#008b83" stroke="none" stroke-width="2"/>
+<text x="542" y="489" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">scene.json</text>
+<text x="542" y="526" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">실행이 끝나도 남는 정보</text>
+<line x1="410" y1="510" x2="514" y2="510" stroke="#008b83" stroke-width="3"/>
+<polygon points="514,510 502.2941876694152,515.654551943446 502.2941876694152,504.345448056554" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="440" y="485" font-size="21" fill="#008b83" font-weight="400" text-anchor="start">저장</text>
+<line x1="514" y1="575" x2="410" y2="575" stroke="#2563eb" stroke-width="3"/>
+<polygon points="410,575 421.7058123305848,569.345448056554 421.7058123305848,580.654551943446" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="430" y="608" font-size="20" fill="#2563eb" font-weight="400" text-anchor="start">불러오기</text>
+<rect x="980" y="450" width="364" height="170" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="980" y="450" width="6" height="170" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="1002" y="489" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">다음 실행</text>
+<text x="1002" y="526" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">파일을 읽어 GPU 자원 재생성</text>
+<line x1="875" y1="531" x2="975" y2="531" stroke="#2563eb" stroke-width="3"/>
+<polygon points="975,531 963.2941876694152,536.654551943446 963.2941876694152,525.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">포인터 주소와 OpenGL 객체 번호는 저장하지 않는다. 재실행하면 달라질 수 있기 때문이다.</text></g></svg>

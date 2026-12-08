@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>06-camera-input</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  06</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">카메라는 장면을 바라보는 기준이다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">시점과 이동 속도를 분리해서 생각하기 · 예정 단계</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="225" width="600" height="454" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="80" y="268" font-size="26" fill="#15263c" font-weight="700" text-anchor="start">위에서 본 카메라와 시야</text>
+<polygon points="355,600 160,320 550,320" fill="#e1f1ef" stroke="#008b83" stroke-width="3"/>
+<polygon points="291,366 349,366 349,424 291,424" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="291,366 311.3,348.6 369.3,348.6 349,366" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="349,366 369.3,348.6 369.3,406.6 349,424" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<circle cx="355" cy="600" r="16" fill="#2563eb"/>
+<line x1="355" y1="590" x2="355" y2="453" stroke="#2563eb" stroke-width="5"/>
+<polygon points="355,453 360.654551943446,464.7058123305848 349.345448056554,464.7058123305848" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="375" y="482" font-size="22" fill="#2563eb" font-weight="400" text-anchor="start">앞으로 W</text>
+<line x1="378" y1="600" x2="533" y2="600" stroke="#2563eb" stroke-width="5"/>
+<polygon points="533,600 521.2941876694152,605.654551943446 521.2941876694152,594.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="419" y="642" font-size="22" fill="#2563eb" font-weight="400" text-anchor="start">오른쪽 D</text>
+<rect x="715" y="225" width="627" height="113" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="715" y="225" width="6" height="113" rx="3" fill="#008b83" stroke="none" stroke-width="2"/>
+<text x="737" y="264" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">View = 카메라 월드 변환의 역변환</text>
+<text x="737" y="301" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">카메라가 +X로 이동하면 장면은 뷰 공간에서 -X로</text>
+<text x="740" y="403" font-size="27" fill="#15263c" font-weight="700" text-anchor="start">동일한 1초 동안 이동</text>
+<text x="740" y="450" font-size="23" fill="#2563eb" font-weight="700" text-anchor="start">30 FPS</text>
+<line x1="875" y1="470" x2="1290" y2="470" stroke="#008b83" stroke-width="5"/>
+<circle cx="875.0" cy="470" r="5" fill="#008b83"/>
+<circle cx="944.1666666666666" cy="470" r="5" fill="#008b83"/>
+<circle cx="1013.3333333333334" cy="470" r="5" fill="#008b83"/>
+<circle cx="1082.5" cy="470" r="5" fill="#008b83"/>
+<circle cx="1151.6666666666667" cy="470" r="5" fill="#008b83"/>
+<circle cx="1220.8333333333333" cy="470" r="5" fill="#008b83"/>
+<circle cx="1290.0" cy="470" r="5" fill="#008b83"/>
+<text x="1290" y="508" font-size="20" fill="#586b80" font-weight="400" text-anchor="end">같은 거리</text>
+<text x="740" y="560" font-size="23" fill="#2563eb" font-weight="700" text-anchor="start">60 FPS</text>
+<line x1="875" y1="580" x2="1290" y2="580" stroke="#008b83" stroke-width="5"/>
+<circle cx="875.0" cy="580" r="5" fill="#008b83"/>
+<circle cx="909.5833333333334" cy="580" r="5" fill="#008b83"/>
+<circle cx="944.1666666666666" cy="580" r="5" fill="#008b83"/>
+<circle cx="978.75" cy="580" r="5" fill="#008b83"/>
+<circle cx="1013.3333333333334" cy="580" r="5" fill="#008b83"/>
+<circle cx="1047.9166666666667" cy="580" r="5" fill="#008b83"/>
+<circle cx="1082.5" cy="580" r="5" fill="#008b83"/>
+<circle cx="1117.0833333333333" cy="580" r="5" fill="#008b83"/>
+<circle cx="1151.6666666666667" cy="580" r="5" fill="#008b83"/>
+<circle cx="1186.25" cy="580" r="5" fill="#008b83"/>
+<circle cx="1220.8333333333333" cy="580" r="5" fill="#008b83"/>
+<circle cx="1255.4166666666667" cy="580" r="5" fill="#008b83"/>
+<circle cx="1290.0" cy="580" r="5" fill="#008b83"/>
+<text x="1290" y="618" font-size="20" fill="#586b80" font-weight="400" text-anchor="end">같은 거리</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">이동량 = 초당 속도 × deltaTime. 매 프레임 고정 거리로 움직이면 FPS에 따라 속도가 달라진다.</text></g></svg>

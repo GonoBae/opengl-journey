@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>03-triangle-shaders</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  03</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">정점 세 개가 삼각형이 되기까지</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">CPU에서 데이터를 준비하고 GPU의 파이프라인으로 그린다 · 예정 단계</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="225" width="274" height="313" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="76" y="266" font-size="25" fill="#15263c" font-weight="700" text-anchor="start">정점 데이터</text>
+<rect x="394" y="225" width="274" height="313" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="414" y="266" font-size="25" fill="#15263c" font-weight="700" text-anchor="start">정점 셰이더</text>
+<rect x="732" y="225" width="274" height="313" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="752" y="266" font-size="25" fill="#15263c" font-weight="700" text-anchor="start">래스터화</text>
+<rect x="1070" y="225" width="274" height="313" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="1090" y="266" font-size="25" fill="#15263c" font-weight="700" text-anchor="start">프래그먼트 셰이더</text>
+<circle cx="110" cy="459" r="9" fill="#2563eb"/>
+<circle cx="273" cy="459" r="9" fill="#2563eb"/>
+<circle cx="192" cy="322" r="9" fill="#2563eb"/>
+<text x="77" y="507" font-size="21" fill="#586b80" font-weight="400" text-anchor="start">위치 · 색 등 속성</text>
+<polygon points="438,459 604,459 521,322" fill="none" stroke="#2563eb" stroke-width="4"/>
+<text x="414" y="507" font-size="21" fill="#586b80" font-weight="400" text-anchor="start">클립 공간 위치 계산</text>
+<rect x="761" y="305" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="787" y="305" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="813" y="305" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="839" y="305" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="865" y="305" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="891" y="305" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="917" y="305" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="943" y="305" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="761" y="328" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="787" y="328" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="813" y="328" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="839" y="328" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="865" y="328" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="891" y="328" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="917" y="328" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="943" y="328" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="761" y="351" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="787" y="351" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="813" y="351" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="839" y="351" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="865" y="351" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="891" y="351" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="917" y="351" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="943" y="351" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="761" y="374" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="787" y="374" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="813" y="374" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="839" y="374" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="865" y="374" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="891" y="374" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="917" y="374" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="943" y="374" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="761" y="397" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="787" y="397" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="813" y="397" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="839" y="397" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="865" y="397" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="891" y="397" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="917" y="397" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="943" y="397" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="761" y="420" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="787" y="420" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="813" y="420" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="839" y="420" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="865" y="420" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="891" y="420" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="917" y="420" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="943" y="420" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="761" y="443" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="787" y="443" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="813" y="443" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="839" y="443" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="865" y="443" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="891" y="443" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="917" y="443" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="943" y="443" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="761" y="466" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<rect x="787" y="466" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="813" y="466" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="839" y="466" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="865" y="466" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="891" y="466" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="917" y="466" width="23" height="20" rx="0" fill="#a7dcd6" stroke="none" stroke-width="2"/>
+<rect x="943" y="466" width="23" height="20" rx="0" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<text x="754" y="507" font-size="21" fill="#586b80" font-weight="400" text-anchor="start">프래그먼트 생성</text>
+<polygon points="1114,459 1280,459 1197,322" fill="#008b83" stroke="#008b83" stroke-width="3"/>
+<text x="1090" y="507" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">색 계산 → 검사 → 기록</text>
+<line x1="339" y1="386" x2="384" y2="386" stroke="#2563eb" stroke-width="3"/>
+<polygon points="384,386 372.2941876694152,391.654551943446 372.2941876694152,380.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<line x1="677" y1="386" x2="722" y2="386" stroke="#2563eb" stroke-width="3"/>
+<polygon points="722,386 710.2941876694152,391.654551943446 710.2941876694152,380.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<line x1="1015" y1="386" x2="1060" y2="386" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1060,386 1048.2941876694151,391.654551943446 1048.2941876694151,380.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="56" y="584" width="394" height="112" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="584" width="6" height="112" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="78" y="623" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">VBO</text>
+<text x="78" y="660" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">정점 데이터 저장</text>
+<rect x="503" y="584" width="394" height="112" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="503" y="584" width="6" height="112" rx="3" fill="#008b83" stroke="none" stroke-width="2"/>
+<text x="525" y="623" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">VAO</text>
+<text x="525" y="660" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">속성 형식과 버퍼 연결 기억</text>
+<rect x="950" y="584" width="394" height="112" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="950" y="584" width="6" height="112" rx="3" fill="#d18b16" stroke="none" stroke-width="2"/>
+<text x="972" y="623" font-size="25" fill="#d18b16" font-weight="700" text-anchor="start">EBO</text>
+<text x="972" y="660" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">정점 인덱스 순서 저장</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">GLAD는 컨텍스트를 선택한 뒤 초기화한다. VAO는 정점 데이터 자체를 복사하는 저장소가 아니다.</text></g></svg>

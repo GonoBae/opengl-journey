@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>05-transforms-3d</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  05</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">좌표는 기준을 바꾸며 화면에 도착한다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">같은 점을 물체·장면·카메라·화면의 기준으로 표현 · 예정 단계</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="240" width="274" height="380" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="78" y="283" font-size="26" fill="#2563eb" font-weight="700" text-anchor="start">LOCAL</text>
+<line x1="101" y1="526" x2="276" y2="526" stroke="#586b80" stroke-width="2"/>
+<polygon points="276,526 264.2941876694152,531.654551943446 264.2941876694152,520.345448056554" fill="#586b80" stroke="#586b80" stroke-width="1"/>
+<line x1="101" y1="526" x2="101" y2="342" stroke="#586b80" stroke-width="2"/>
+<polygon points="101,342 106.654551943446,353.7058123305848 95.345448056554,353.7058123305848" fill="#586b80" stroke="#586b80" stroke-width="1"/>
+<rect x="394" y="240" width="274" height="380" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="416" y="283" font-size="26" fill="#2563eb" font-weight="700" text-anchor="start">WORLD</text>
+<line x1="439" y1="526" x2="614" y2="526" stroke="#586b80" stroke-width="2"/>
+<polygon points="614,526 602.2941876694152,531.654551943446 602.2941876694152,520.345448056554" fill="#586b80" stroke="#586b80" stroke-width="1"/>
+<line x1="439" y1="526" x2="439" y2="342" stroke="#586b80" stroke-width="2"/>
+<polygon points="439,342 444.654551943446,353.7058123305848 433.345448056554,353.7058123305848" fill="#586b80" stroke="#586b80" stroke-width="1"/>
+<rect x="732" y="240" width="274" height="380" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="754" y="283" font-size="26" fill="#2563eb" font-weight="700" text-anchor="start">VIEW</text>
+<line x1="777" y1="526" x2="952" y2="526" stroke="#586b80" stroke-width="2"/>
+<polygon points="952,526 940.2941876694152,531.654551943446 940.2941876694152,520.345448056554" fill="#586b80" stroke="#586b80" stroke-width="1"/>
+<line x1="777" y1="526" x2="777" y2="342" stroke="#586b80" stroke-width="2"/>
+<polygon points="777,342 782.654551943446,353.7058123305848 771.345448056554,353.7058123305848" fill="#586b80" stroke="#586b80" stroke-width="1"/>
+<rect x="1070" y="240" width="274" height="380" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="1092" y="283" font-size="26" fill="#2563eb" font-weight="700" text-anchor="start">SCREEN</text>
+<line x1="1115" y1="526" x2="1290" y2="526" stroke="#586b80" stroke-width="2"/>
+<polygon points="1290,526 1278.2941876694151,531.654551943446 1278.2941876694151,520.345448056554" fill="#586b80" stroke="#586b80" stroke-width="1"/>
+<line x1="1115" y1="526" x2="1115" y2="342" stroke="#586b80" stroke-width="2"/>
+<polygon points="1115,342 1120.654551943446,353.7058123305848 1109.345448056554,353.7058123305848" fill="#586b80" stroke="#586b80" stroke-width="1"/>
+<polygon points="140,410 208,410 208,478 140,478" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="140,410 163.8,389.6 231.8,389.6 208,410" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="208,410 231.8,389.6 231.8,457.6 208,478" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="526,351 594,351 594,419 526,419" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="526,351 549.8,330.6 617.8,330.6 594,351" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="594,351 617.8,330.6 617.8,398.6 594,419" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="847,390 915,390 915,458 847,458" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="847,390 870.8,369.6 938.8,369.6 915,390" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="915,390 938.8,369.6 938.8,437.6 915,458" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1133,478 1225,478 1225,386 1133,386" fill="#b9ded9" stroke="#008b83" stroke-width="3"/>
+<line x1="337" y1="434" x2="386" y2="434" stroke="#2563eb" stroke-width="3"/>
+<polygon points="386,434 374.2941876694152,439.654551943446 374.2941876694152,428.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="362" y="408" font-size="24" fill="#008b83" font-weight="700" text-anchor="middle">M</text>
+<line x1="675" y1="434" x2="724" y2="434" stroke="#2563eb" stroke-width="3"/>
+<polygon points="724,434 712.2941876694152,439.654551943446 712.2941876694152,428.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="700" y="408" font-size="24" fill="#008b83" font-weight="700" text-anchor="middle">V</text>
+<line x1="1013" y1="434" x2="1062" y2="434" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1062,434 1050.2941876694151,439.654551943446 1050.2941876694151,428.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="1038" y="408" font-size="24" fill="#008b83" font-weight="700" text-anchor="middle">P*</text>
+<text x="76" y="580" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">물체 자체의 좌표</text>
+<text x="414" y="580" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">장면 속 위치</text>
+<text x="752" y="580" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">카메라 기준 좌표</text>
+<text x="1090" y="580" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">최종 픽셀 위치</text>
+<text x="57" y="674" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">* P 이후: 클립 좌표 → w로 나누기(NDC) → 뷰포트 변환</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">열벡터 규약: clip = P × V × M × local. 행렬을 곱하는 순서가 달라지면 결과도 달라진다.</text></g></svg>

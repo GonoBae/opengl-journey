@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>11-rendering-effects</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  11</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">한 장면에서 여러 화면 효과를 만든다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">효과 활동 계획 · 중간 렌더 결과를 다음 단계의 입력으로 사용하기</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<text x="56" y="235" font-size="27" fill="#2563eb" font-weight="700" text-anchor="start">장면</text>
+<rect x="56" y="280" width="335" height="300" rx="0" fill="#edf4fc" stroke="#d7e1ea" stroke-width="2"/>
+<polygon points="115,390 250,390 250,525 115,525" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="115,390 162.25,349.5 297.25,349.5 250,390" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="250,390 297.25,349.5 297.25,484.5 250,525" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="410" y1="425" x2="490" y2="425" stroke="#2563eb" stroke-width="3"/>
+<polygon points="490,425 478.2941876694152,430.654551943446 478.2941876694152,419.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="520" y="235" font-size="27" fill="#008b83" font-weight="700" text-anchor="start">화면 밖 렌더링</text>
+<rect x="520" y="280" width="335" height="300" rx="0" fill="white" stroke="#008b83" stroke-width="2"/>
+<polygon points="579,390 714,390 714,525 579,525" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<polygon points="579,390 626.25,349.5 761.25,349.5 714,390" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polygon points="714,390 761.25,349.5 761.25,484.5 714,525" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<text x="548" y="553" font-size="23" fill="#008b83" font-weight="700" text-anchor="start">FBO · 컬러 / 깊이</text>
+<line x1="874" y1="425" x2="954" y2="425" stroke="#008b83" stroke-width="3"/>
+<polygon points="954,425 942.2941876694152,430.654551943446 942.2941876694152,419.345448056554" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="985" y="235" font-size="27" fill="#2563eb" font-weight="700" text-anchor="start">효과를 적용한 화면</text>
+<rect x="985" y="280" width="350" height="300" rx="0" fill="#182c43" stroke="#d7e1ea" stroke-width="2"/>
+<polygon points="1045,390 1180,390 1180,525 1045,525" fill="#edf4fc" stroke="#d18b16" stroke-width="3"/>
+<polygon points="1045,390 1092.25,349.5 1227.25,349.5 1180,390" fill="#dbeafe" stroke="#d18b16" stroke-width="3"/>
+<polygon points="1180,390 1227.25,349.5 1227.25,484.5 1180,525" fill="#bfdbfe" stroke="#d18b16" stroke-width="3"/>
+<text x="56" y="654" font-size="25" fill="#15263c" font-weight="700" text-anchor="start">그림자 · 투명도 · 반사</text>
+<text x="520" y="654" font-size="25" fill="#15263c" font-weight="700" text-anchor="start">필터 · HDR · 블룸</text>
+<text x="985" y="654" font-size="25" fill="#15263c" font-weight="700" text-anchor="start">원본과 비교 / 캡처</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">여러 패스가 필요하면 읽는 텍스처와 쓰는 텍스처를 번갈아 사용한다. 그림은 효과의 개념 예시다.</text></g></svg>

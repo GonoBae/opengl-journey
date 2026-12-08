@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>09-material-lighting</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  09</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">형상, 표면, 빛을 따로 생각한다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">같은 Mesh라도 Material과 Light에 따라 다른 결과가 된다 · 예정 단계</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="56" y="226" width="398" height="366" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="80" y="272" font-size="26" fill="#15263c" font-weight="700" text-anchor="start">MESH</text>
+<rect x="501" y="226" width="398" height="366" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="525" y="272" font-size="26" fill="#15263c" font-weight="700" text-anchor="start">MATERIAL</text>
+<rect x="946" y="226" width="398" height="366" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<text x="970" y="272" font-size="26" fill="#15263c" font-weight="700" text-anchor="start">LIGHT</text>
+<polygon points="169,368 295,368 295,494 169,494" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polygon points="169,368 213.1,330.2 339.1,330.2 295,368" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polygon points="295,368 339.1,330.2 339.1,456.2 295,494" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="200.5" y1="368" x2="200.5" y2="494" stroke="#2563eb" stroke-width="1"/>
+<line x1="169" y1="399.5" x2="295" y2="399.5" stroke="#2563eb" stroke-width="1"/>
+<line x1="232.0" y1="368" x2="232.0" y2="494" stroke="#2563eb" stroke-width="1"/>
+<line x1="169" y1="431.0" x2="295" y2="431.0" stroke="#2563eb" stroke-width="1"/>
+<line x1="263.5" y1="368" x2="263.5" y2="494" stroke="#2563eb" stroke-width="1"/>
+<line x1="169" y1="462.5" x2="295" y2="462.5" stroke="#2563eb" stroke-width="1"/>
+<rect x="612" y="333" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="648" y="333" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="684" y="333" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="720" y="333" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="756" y="333" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="612" y="369" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="648" y="369" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="684" y="369" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="720" y="369" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="756" y="369" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="612" y="405" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="648" y="405" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="684" y="405" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="720" y="405" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="756" y="405" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="612" y="441" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="648" y="441" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="684" y="441" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="720" y="441" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="756" y="441" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="612" y="477" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="648" y="477" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="684" y="477" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<rect x="720" y="477" width="36" height="36" rx="0" fill="#008b83" stroke="none" stroke-width="2"/>
+<rect x="756" y="477" width="36" height="36" rx="0" fill="#b5e0db" stroke="none" stroke-width="2"/>
+<circle cx="1040" cy="350" r="29" fill="#d18b16"/>
+<line x1="1080.0" y1="350.0" x2="1098.0" y2="350.0" stroke="#d18b16" stroke-width="3"/>
+<line x1="1068.284271247462" y1="378.2842712474619" x2="1081.0121933088199" y2="391.01219330881975" stroke="#d18b16" stroke-width="3"/>
+<line x1="1040.0" y1="390.0" x2="1040.0" y2="408.0" stroke="#d18b16" stroke-width="3"/>
+<line x1="1011.7157287525381" y1="378.2842712474619" x2="998.9878066911803" y2="391.01219330881975" stroke="#d18b16" stroke-width="3"/>
+<line x1="1000.0" y1="350.0" x2="982.0" y2="350.0" stroke="#d18b16" stroke-width="3"/>
+<line x1="1011.7157287525381" y1="321.7157287525381" x2="998.9878066911803" y2="308.98780669118025" stroke="#d18b16" stroke-width="3"/>
+<line x1="1040.0" y1="310.0" x2="1040.0" y2="292.0" stroke="#d18b16" stroke-width="3"/>
+<line x1="1068.284271247462" y1="321.7157287525381" x2="1081.0121933088199" y2="308.98780669118025" stroke="#d18b16" stroke-width="3"/>
+<line x1="1005" y1="507" x2="1290" y2="507" stroke="#15263c" stroke-width="4"/>
+<line x1="1180" y1="503" x2="1180" y2="382" stroke="#008b83" stroke-width="4"/>
+<polygon points="1180,382 1185.654551943446,393.7058123305848 1174.345448056554,393.7058123305848" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="1200" y="414" font-size="23" fill="#008b83" font-weight="400" text-anchor="start">법선 N</text>
+<line x1="1180" y1="503" x2="1070" y2="383" stroke="#d18b16" stroke-width="4"/>
+<polygon points="1070,383 1082.0781820646696,387.8080680124864 1073.7416293124868,395.44990803532056" fill="#d18b16" stroke="#d18b16" stroke-width="1"/>
+<text x="1074" y="456" font-size="20" fill="#d18b16" font-weight="400" text-anchor="start">빛 방향 L</text>
+<text x="80" y="559" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">정점 · 인덱스 · 법선 · UV</text>
+<text x="525" y="559" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">색 · 텍스처 · 표면 속성</text>
+<text x="970" y="559" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">방향 · 색 · 세기</text>
+<text x="700" y="667" font-size="29" fill="#008b83" font-weight="700" text-anchor="middle">형상 + 표면 + 빛 → 셰이더가 최종 색 계산</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">법선과 빛 방향은 같은 좌표계에서 계산한다. UV는 표면을 텍스처 위치에 연결한다.</text></g></svg>

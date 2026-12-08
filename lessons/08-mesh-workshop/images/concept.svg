@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>08-mesh-workshop</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  08</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">메시의 점과 면을 직접 편집한다</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">메시 활동 계획 · 물체 전체의 이동과 형상 데이터의 수정을 구분하기</text>
+<line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
+<text x="56" y="235" font-size="27" fill="#2563eb" font-weight="700" text-anchor="start">불러오기 / 만들기</text>
+<polygon points="85,335 255,335 255,505 85,505" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polygon points="85,335 144.5,284.0 314.5,284.0 255,335" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polygon points="255,335 314.5,284.0 314.5,454.0 255,505" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="56" y="570" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">정점 + 인덱스 + UV + 법선</text>
+<line x1="348" y1="420" x2="454" y2="420" stroke="#2563eb" stroke-width="3"/>
+<polygon points="454,420 442.2941876694152,425.654551943446 442.2941876694152,414.345448056554" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="480" y="235" font-size="27" fill="#008b83" font-weight="700" text-anchor="start">선택하고 바꾸기</text>
+<polygon points="490,340 675,300 675,520 490,520" fill="#edf4fc" stroke="#2563eb" stroke-width="3"/>
+<line x1="490" y1="340" x2="675" y2="520" stroke="#2563eb" stroke-width="3"/>
+<polygon points="490,340 675,300 675,520" fill="#fee3d9" stroke="#d18b16" stroke-width="3"/>
+<circle cx="490" cy="340" r="8" fill="#2563eb"/>
+<circle cx="675" cy="300" r="8" fill="#2563eb"/>
+<circle cx="675" cy="520" r="8" fill="#2563eb"/>
+<circle cx="490" cy="520" r="8" fill="#2563eb"/>
+<circle cx="675" cy="300" r="11" fill="#e34a52"/>
+<line x1="650" y1="340" x2="675" y2="300" stroke="#e34a52" stroke-width="3"/>
+<polygon points="675,300 673.5909823308648,312.923415539557 664.000881414963,306.92960246711846" fill="#e34a52" stroke="#e34a52" stroke-width="1"/>
+<text x="702" y="315" font-size="22" fill="#e34a52" font-weight="400" text-anchor="start">정점 이동</text>
+<line x1="590" y1="410" x2="590" y2="350" stroke="#008b83" stroke-width="3"/>
+<polygon points="590,350 595.654551943446,361.7058123305848 584.345448056554,361.7058123305848" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="520" y="590" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">면 선택·삭제 / 법선 재계산</text>
+<line x1="818" y1="420" x2="926" y2="420" stroke="#008b83" stroke-width="3"/>
+<polygon points="926,420 914.2941876694152,425.654551943446 914.2941876694152,414.345448056554" fill="#008b83" stroke="#008b83" stroke-width="1"/>
+<text x="958" y="235" font-size="27" fill="#2563eb" font-weight="700" text-anchor="start">저장하고 비교하기</text>
+<rect x="958" y="310" width="375" height="120" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="958" y="310" width="6" height="120" rx="3" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="980" y="349" font-size="25" fill="#2563eb" font-weight="700" text-anchor="start">모델 파일</text>
+<text x="980" y="386" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">선택 형식으로 내보내기</text>
+<line x1="1145" y1="440" x2="1145" y2="492" stroke="#2563eb" stroke-width="3"/>
+<polygon points="1145,492 1139.345448056554,480.2941876694152 1150.654551943446,480.2941876694152" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="958" y="510" width="375" height="120" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
+<rect x="958" y="510" width="6" height="120" rx="3" fill="#008b83" stroke="none" stroke-width="2"/>
+<text x="980" y="549" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">다시 불러온 메시</text>
+<text x="980" y="586" font-size="20" fill="#586b80" font-weight="400" text-anchor="start">정점·면·UV·법선 확인</text>
+<text x="56" y="657" font-size="25" fill="#15263c" font-weight="700" text-anchor="start">추가 실험: 점·선·면 표시 전환 / 경계 상자 / 크기 측정</text>
+<rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">Transform은 배치를, 정점 편집은 형상을 바꾼다. 장면 전체 저장은 별도 활동이다.</text></g></svg>

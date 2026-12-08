@@ -1,0 +1,9 @@
+# Local CMake build output (including downloaded dependencies)
+build/
+build-*/
+out/
+
+# Editor / OS generated files
+.vs/
+.DS_Store
+Thumbs.db
