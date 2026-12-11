@@ -1,0 +1,14 @@
+#include "Renderer.h"
+#include "ShaderProgram.h"
+#include "Mesh.h"
+
+#include <glad/gl.h>
+
+void Renderer::drawTriangle(const ShaderProgram &shader, const Mesh &mesh) const
+{
+    shader.use();
+    // 이번에 그릴 때 이 메시의 정점 데이터를 써
+    mesh.bind();
+    // 0부터 3개의 데이터를 읽어서 삼각형 그려
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+}

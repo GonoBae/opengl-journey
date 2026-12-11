@@ -14,6 +14,7 @@ public:
     Window& operator=(const Window&) = delete;
 
     bool shouldClose() const;
+    void swapBuffers() const;
 
 private:
     GLFWwindow* handle = nullptr;

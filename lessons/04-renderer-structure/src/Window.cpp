@@ -33,3 +33,8 @@ bool Window::shouldClose() const
 {
     return glfwWindowShouldClose(handle) == GLFW_TRUE;
 }
+
+void Window::swapBuffers() const
+{
+    glfwSwapBuffers(handle);
+}

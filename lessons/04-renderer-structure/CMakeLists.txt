@@ -2,6 +2,9 @@
 add_executable(opengl_journey
     src/main.cpp
     src/Window.cpp
+    src/ShaderProgram.cpp
+    src/Mesh.cpp
+    src/Renderer.cpp
 )
 target_link_libraries(opengl_journey
     PRIVATE
