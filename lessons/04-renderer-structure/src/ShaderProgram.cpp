@@ -2,6 +2,7 @@
 
 #include <stdexcept>
 #include <string>
+#include "ShaderProgram.h"
 
 ShaderProgram::ShaderProgram(const char *vertexSource, const char *fragmentSource)
 {

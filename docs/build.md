@@ -8,8 +8,11 @@
 | --- | --- | --- |
 | VS Code, CMake 3.20 이상, Git | Visual Studio 2022 C++ 도구 | Xcode Command Line Tools |
 
-처음 구성할 때 GLFW를 다운로드합니다. `LESSON`은 00~02 중 하나를 선택합니다.
-아래는 02 예제입니다. 단계별로 `LESSON`과 빌드 폴더 이름을 함께 바꾸면 됩니다.
+`LESSON`에는 00~05 중 실행할 과정의 폴더 이름을 지정합니다.
+
+01부터는 창과 컨텍스트를 만드는 GLFW를 사용합니다. 05에서는 행렬 계산에 쓰는 GLM도 필요합니다. CMake가 첫 구성 때 필요한 라이브러리를 다운로드합니다.
+
+아래는 02 예제입니다. 05를 실행하려면 각 명령의 `02-color-buffers`를 모두 `05-transforms-3d`로 바꿉니다.
 
 ## Windows
 
@@ -20,8 +23,6 @@ cmake --build build/windows/02-color-buffers --config Debug
 ```
 
 ## macOS
-
-macOS 명령은 안내용이며 실제 기기 검증 전입니다.
 
 ```bash
 cmake -S . -B build/macos/02-color-buffers -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Debug -DLESSON=02-color-buffers
@@ -39,8 +40,9 @@ cmake --build build/macos/02-color-buffers
 
 ## 검증 기록
 
-2026-12-08: Windows/MSVC에서 00~02 빌드 성공, 00 실행 확인.
-01~02의 GUI 동작은 구조 변경 직후 재검증하지 않았습니다.
+- 2026-12-08 Windows/MSVC에서 00~02 빌드와 00 실행을 확인했습니다. 구조 변경 직후 01과 02의 GUI 동작은 재검증하지 않았습니다.
+- macOS에서 [04 렌더러 구조](../lessons/04-renderer-structure/README.md)와 [05-01 물체 이동](../lessons/05-transforms-3d/README.md)의 빌드·실행을 확인했습니다. 두 예제의 Windows 빌드·실행은 미검증입니다.
+
 이전 `build-verify`는 `build/_deps/glfw-src`를 참조하는 검증용 폴더입니다.
 새 빌드 폴더의 독립 빌드를 확인하기 전에 기존 `build`를 통째로 삭제하지 않습니다.
 이번 문서 정리에서는 빌드 폴더를 이동하거나 삭제하지 않았습니다.

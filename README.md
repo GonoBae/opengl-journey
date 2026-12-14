@@ -2,8 +2,11 @@
 
 **그림으로 이해하고, 직접 편집하고 저장하며 만드는 나만의 렌더링 도구.**
 
-C++17 · OpenGL 3.3 Core · GLFW / GLAD · CMake · VS Code  
+C++17 · OpenGL 3.3 Core · GLFW / GLAD · GLM · CMake · VS Code
+
 Windows + macOS 공통 소스 · Qt는 기능을 익힌 뒤 통합
+
+**00~04 실행 예제 구현 · 05 좌표와 3D 진행 중 · 06부터 예정**
 
 | 순번 | 과정 | 직접 해볼 일 | 개념 |
 | --- | --- | --- | --- |
@@ -23,8 +26,6 @@ Windows + macOS 공통 소스 · Qt는 기능을 익힌 뒤 통합
 | 13 | 성능 실험 | CPU·GPU 측정, 인스턴싱, 컬링 | [개념](lessons/13-performance/concepts.md) |
 | 14 | Qt 편집기 | 파일 메뉴, 속성, 조작 도구, 실행 취소 | [개념](lessons/14-qt-editor/concepts.md) |
 
-**실행 코드: 00~02만 구현. 이후는 활동 계획이며, macOS 실행은 아직 미검증입니다.**
-
-00~04 이후에는 선행 학습을 확인하고 관심 있는 활동을 선택합니다. 심화·확장은 선택 과정입니다.
+04까지 기초를 익힌 뒤에는 선행 학습을 확인하고 관심 있는 활동을 선택합니다.
 
 [학습 방식](docs/learning-method.md) · [빌드·실행](docs/build.md) · [폴더 구조](docs/project-structure.md)

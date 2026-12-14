@@ -143,13 +143,13 @@ def triangle():
     d.save(3)
 
 def structure():
-    d=Diagram(4,'파일을 나누기 전에 책임을 나눈다','삼각형이 동작한 다음, 반복되는 역할부터 클래스와 자원 수명으로 정리 · 예정 단계')
-    d.box(510,212,380,90,'Application','시작 · 반복 · 종료')
-    d.box(145,370,380,90,'Window','창과 이벤트')
+    d=Diagram(4,'파일을 나누기 전에 책임을 나눈다','삼각형을 그리는 네 클래스의 역할과 OpenGL 자원의 정리 순서')
+    d.box(510,212,380,90,'main()','시작 · 반복 · 종료')
+    d.box(145,370,380,90,'Window','창과 OpenGL 컨텍스트')
     d.box(875,370,380,90,'Renderer','그리기 호출과 상태',TEAL)
     d.arrow(560,305,338,367);d.arrow(840,305,1064,367)
-    d.box(750,535,280,90,'ShaderProgram','셰이더 자원',TEAL)
-    d.box(1060,535,280,90,'Mesh','정점·인덱스 자원',TEAL)
+    d.box(750,535,280,90,'ShaderProgram','셰이더 프로그램',TEAL)
+    d.box(1060,535,280,90,'Mesh','VAO와 VBO',TEAL)
     d.arrow(1000,463,890,532,TEAL);d.arrow(1130,463,1200,532,TEAL)
     d.text(70,532,'종료 순서',23,INK,True)
     d.text(70,576,'GPU 자원 정리',25,TEAL,True)
@@ -159,7 +159,7 @@ def structure():
     d.save(4)
 
 def transforms():
-    d=Diagram(5,'좌표는 기준을 바꾸며 화면에 도착한다','같은 점을 물체·장면·카메라·화면의 기준으로 표현 · 예정 단계')
+    d=Diagram(5,'물체의 좌표가 화면에 표시되기까지','모델 행렬(M)로 물체를 옮기고 뷰 행렬(V)과 투영 행렬(P)로 화면에 보이는 위치를 계산한다.')
     xs=[56,394,732,1070]
     for x,title in zip(xs,['LOCAL','WORLD','VIEW','SCREEN']):
         d.rect(x,240,274,380,'white',LINE,16);d.text(x+22,283,title,26,BLUE,True)
@@ -169,8 +169,8 @@ def transforms():
     for x,label in [(330,'M'),(668,'V'),(1006,'P*')]:
         d.arrow(x+7,434,x+56,434);d.text(x+32,408,label,24,TEAL,True,'middle')
     for x,label in zip(xs,['물체 자체의 좌표','장면 속 위치','카메라 기준 좌표','최종 픽셀 위치']):d.text(x+20,580,label,22,MUTED)
-    d.text(57,674,'* P 이후: 클립 좌표 → w로 나누기(NDC) → 뷰포트 변환',25,TEAL,True)
-    d.footer('열벡터 규약: clip = P × V × M × local. 행렬을 곱하는 순서가 달라지면 결과도 달라진다.')
+    d.text(57,674,'* 투영 이후   클립 좌표 → w로 나누기(NDC) → 뷰포트 변환',25,TEAL,True)
+    d.footer('clip = P × V × M × local   ·   열벡터에는 오른쪽 행렬부터 차례로 적용한다.')
     d.save(5)
 
 def camera():

@@ -64,8 +64,10 @@ int main()
 
         Renderer renderer;
 
+        renderer.setClearColor(0.1f, 0.2f, 0.3f, 0.1f);
         while (!window.shouldClose())
         {
+            renderer.clear();
             renderer.drawTriangle(shader, mesh);
             window.swapBuffers();
             glfwWaitEvents();

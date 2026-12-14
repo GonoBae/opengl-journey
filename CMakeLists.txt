@@ -15,6 +15,7 @@ set(AVAILABLE_LESSONS
     "02-color-buffers"
     "03-triangle-shaders"
     "04-renderer-structure"
+    "05-transforms-3d"
 )
 set_property(               # 설정해라
     CACHE LESSON            # 캐시 변수 LESSON

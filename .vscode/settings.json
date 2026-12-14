@@ -1,3 +1,6 @@
 {
-    "cmake.enableLanguageServices": true
+    "cmake.enableLanguageServices": true,
+    "C_Cpp.files.exclude": {
+        "**/lessons/04-renderer-structure": true
+    }
 }

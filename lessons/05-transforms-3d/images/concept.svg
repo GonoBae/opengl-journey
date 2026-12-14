@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>05-transforms-3d</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
 <text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  05</text>
-<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">좌표는 기준을 바꾸며 화면에 도착한다</text>
-<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">같은 점을 물체·장면·카메라·화면의 기준으로 표현 · 예정 단계</text>
+<text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">물체의 좌표가 화면에 표시되기까지</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">모델 행렬(M)로 물체를 옮기고 뷰 행렬(V)과 투영 행렬(P)로 화면에 보이는 위치를 계산한다.</text>
 <line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
 <rect x="56" y="240" width="274" height="380" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
 <text x="78" y="283" font-size="26" fill="#2563eb" font-weight="700" text-anchor="start">LOCAL</text>
@@ -50,6 +50,6 @@
 <text x="414" y="580" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">장면 속 위치</text>
 <text x="752" y="580" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">카메라 기준 좌표</text>
 <text x="1090" y="580" font-size="22" fill="#586b80" font-weight="400" text-anchor="start">최종 픽셀 위치</text>
-<text x="57" y="674" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">* P 이후: 클립 좌표 → w로 나누기(NDC) → 뷰포트 변환</text>
+<text x="57" y="674" font-size="25" fill="#008b83" font-weight="700" text-anchor="start">* 투영 이후   클립 좌표 → w로 나누기(NDC) → 뷰포트 변환</text>
 <rect x="56" y="740" width="1288" height="52" rx="12" fill="#edf4fc" stroke="none" stroke-width="2"/>
-<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">열벡터 규약: clip = P × V × M × local. 행렬을 곱하는 순서가 달라지면 결과도 달라진다.</text></g></svg>
+<text x="80" y="774" font-size="23" fill="#15263c" font-weight="400" text-anchor="start">clip = P × V × M × local   ·   열벡터에는 오른쪽 행렬부터 차례로 적용한다.</text></g></svg>
