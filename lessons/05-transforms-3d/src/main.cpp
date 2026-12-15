@@ -22,7 +22,7 @@ int main()
     int exitCode = 0;
     try // 여기서 ~Window() 호출되어 창을 정리
     {
-        Window window(800, 600, "04 Renderer Structure");
+        Window window(800, 800, "04 Renderer Structure");
 
         if (!gladLoadGL(glfwGetProcAddress))
         {
@@ -60,7 +60,10 @@ int main()
         ShaderProgram shader(vertexSource, fragmentSource);
 
         glm::mat4 model(1.0f);
-        model = glm::translate(model, glm::vec3(0.3f, 0.0f, 0.0f));
+        
+        model = glm::rotate(model, glm::radians(90.0f), glm::vec3(0.0f, 0.0f, 1.0f));
+        model = glm::translate(model, glm::vec3(0.4f, 0.0f, 0.0f));
+        
         shader.SetMat4("model", model);
 
         const float vertices[] = {

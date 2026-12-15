@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="512" viewBox="0 0 1200 512" role="img" aria-labelledby="title desc">
+<title id="title">05-02 · 회전 행렬의 두 열을 따라 걷기</title>
+<desc id="desc">길이 1인 두 방향을 30도 돌린 뒤 A 방향으로 세 칸, B 방향으로 두 칸 가면 가로 좌표는 약 1.60이 된다.</desc>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<rect x="0" y="0" width="1200" height="512" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="36" y="49" font-size="23" font-weight="700" fill="#007c75" text-anchor="start">05-02</text>
+<text x="138" y="50" font-size="31" font-weight="700" fill="#15263c" text-anchor="start">회전 행렬의 두 열을 따라 걷기</text>
+<line x1="36" y1="73" x2="1164" y2="73" stroke="#d7e1ea" stroke-width="2"/>
+<line x1="550" y1="98" x2="550" y2="475" stroke="#d7e1ea" stroke-width="2"/>
+<text x="268" y="121" font-size="26" font-weight="700" fill="#15263c" text-anchor="middle">회전한 한 칸의 방향</text>
+<text x="876" y="121" font-size="26" font-weight="700" fill="#15263c" text-anchor="middle">(3, 2)를 같은 각도로 회전</text>
+<line x1="68" y1="373" x2="485" y2="373" stroke="#b5c6d8" stroke-width="2"/>
+<polygon points="498,373 486.183,367.581 486.183,378.419" fill="#b5c6d8" fill-opacity="1" stroke="#b5c6d8" stroke-width="1" stroke-linejoin="round"/>
+<line x1="282" y1="400" x2="282" y2="166" stroke="#b5c6d8" stroke-width="2"/>
+<polygon points="282,153 276.581,164.817 287.419,164.817" fill="#b5c6d8" fill-opacity="1" stroke="#b5c6d8" stroke-width="1" stroke-linejoin="round"/>
+<text x="502" y="400" font-size="20" font-weight="500" fill="#52677d" text-anchor="middle">x</text>
+<text x="262" y="164" font-size="20" font-weight="500" fill="#52677d" text-anchor="middle">y</text>
+<path d="M 445 373 A 163 163 0 0 0 119 373" stroke="#b5c6d8" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+<line x1="423.162" y1="291.5" x2="423.162" y2="373" stroke="#235bd3" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="200.5" y1="231.838" x2="282" y2="231.838" stroke="#007c75" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="282" y1="373" x2="409.306" y2="299.5" stroke="#235bd3" stroke-width="5"/>
+<polygon points="423.162,291.5 407.232,292.995 413.902,304.548" fill="#235bd3" fill-opacity="1" stroke="#235bd3" stroke-width="1" stroke-linejoin="round"/>
+<line x1="282" y1="373" x2="208.5" y2="245.694" stroke="#007c75" stroke-width="5"/>
+<polygon points="200.5,231.838 201.995,247.768 213.548,241.098" fill="#007c75" fill-opacity="1" stroke="#007c75" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="282" cy="373" r="6" fill="#15263c" stroke="white" stroke-width="2"/>
+<path d="M 334 373 A 52 52 0 0 0 327.033 347" stroke="#52677d" stroke-width="2" fill="none"/>
+<text x="365" y="362" font-size="21" font-weight="500" fill="#52677d" text-anchor="middle">30°</text>
+<text x="445" y="276" font-size="27" font-weight="700" fill="#235bd3" text-anchor="middle">A′</text>
+<text x="177" y="214" font-size="27" font-weight="700" fill="#007c75" text-anchor="middle">B′</text>
+<text x="274" y="436" font-size="24" font-weight="700" fill="#235bd3" text-anchor="middle">A′ = (cos θ,  sin θ)</text>
+<text x="274" y="472" font-size="24" font-weight="700" fill="#007c75" text-anchor="middle">B′ = (−sin θ,  cos θ)</text>
+<line x1="623" y1="400" x2="1098" y2="400" stroke="#b5c6d8" stroke-width="2"/>
+<polygon points="1111,400 1099.183,394.581 1099.183,405.419" fill="#b5c6d8" fill-opacity="1" stroke="#b5c6d8" stroke-width="1" stroke-linejoin="round"/>
+<line x1="693" y1="417" x2="693" y2="162" stroke="#b5c6d8" stroke-width="2"/>
+<polygon points="693,149 687.581,160.817 698.419,160.817" fill="#b5c6d8" fill-opacity="1" stroke="#b5c6d8" stroke-width="1" stroke-linejoin="round"/>
+<text x="1128" y="409" font-size="21" font-weight="500" fill="#52677d" text-anchor="middle">x</text>
+<text x="673" y="159" font-size="21" font-weight="500" fill="#52677d" text-anchor="middle">y</text>
+<line x1="874.865" y1="295" x2="874.865" y2="430" stroke="#235bd3" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="804.865" y1="173.756" x2="804.865" y2="473" stroke="#52677d" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="693" y1="400" x2="804.865" y2="173.756" stroke="#15263c" stroke-width="2.5" stroke-dasharray="6 5"/>
+<line x1="693" y1="400" x2="740.631" y2="372.5" stroke="#235bd3" stroke-width="5"/>
+<polygon points="753.622,365 738.687,366.402 744.94,377.233" fill="#235bd3" fill-opacity="1" stroke="#235bd3" stroke-width="1" stroke-linejoin="round"/>
+<line x1="753.622" y1="365" x2="801.253" y2="337.5" stroke="#235bd3" stroke-width="5"/>
+<polygon points="814.244,330 799.309,331.402 805.562,342.233" fill="#235bd3" fill-opacity="1" stroke="#235bd3" stroke-width="1" stroke-linejoin="round"/>
+<line x1="814.244" y1="330" x2="861.875" y2="302.5" stroke="#235bd3" stroke-width="5"/>
+<polygon points="874.865,295 859.931,296.402 866.184,307.233" fill="#235bd3" fill-opacity="1" stroke="#235bd3" stroke-width="1" stroke-linejoin="round"/>
+<line x1="874.865" y1="295" x2="847.365" y2="247.369" stroke="#007c75" stroke-width="5"/>
+<polygon points="839.865,234.378 841.267,249.313 852.098,243.06" fill="#007c75" fill-opacity="1" stroke="#007c75" stroke-width="1" stroke-linejoin="round"/>
+<line x1="839.865" y1="234.378" x2="812.365" y2="186.747" stroke="#007c75" stroke-width="5"/>
+<polygon points="804.865,173.756 806.267,188.691 817.098,182.438" fill="#007c75" fill-opacity="1" stroke="#007c75" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="693" cy="400" r="6" fill="#15263c" stroke="white" stroke-width="2"/>
+<circle cx="804.865" cy="173.756" r="6" fill="#15263c" stroke="white" stroke-width="2"/>
+<text x="827" y="173" font-size="23" font-weight="700" fill="#15263c" text-anchor="start">P′ (1.60, 3.23)</text>
+<text x="886" y="239" font-size="24" font-weight="700" fill="#007c75" text-anchor="middle">2 B′</text>
+<text x="838" y="371" font-size="24" font-weight="700" fill="#235bd3" text-anchor="middle">3 A′</text>
+<line x1="693" y1="428" x2="861.865" y2="428" stroke="#235bd3" stroke-width="4"/>
+<polygon points="874.865,428 863.049,422.581 863.049,433.419" fill="#235bd3" fill-opacity="1" stroke="#235bd3" stroke-width="1" stroke-linejoin="round"/>
+<line x1="874.865" y1="464" x2="817.865" y2="464" stroke="#007c75" stroke-width="4"/>
+<polygon points="804.865,464 816.682,469.419 816.682,458.581" fill="#007c75" fill-opacity="1" stroke="#007c75" stroke-width="1" stroke-linejoin="round"/>
+<line x1="874.865" y1="428" x2="874.865" y2="464" stroke="#b5c6d8" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="908" y="437" font-size="22" font-weight="600" fill="#235bd3" text-anchor="start">오른쪽으로 2.60</text>
+<text x="908" y="473" font-size="22" font-weight="600" fill="#007c75" text-anchor="start">왼쪽으로 1.00</text>
+</g>
+</svg>

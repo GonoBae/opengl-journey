@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="646" viewBox="0 0 1200 646" role="img" aria-labelledby="title desc">
+<title id="title">05-04 · 어느 쪽을 먼저 적용할까?</title>
+<desc id="desc">점선은 첫 번째 변환을, 실선은 두 번째 변환까지 거친 결과를 나타낸다. 주황색 점은 최종 로컬 원점이다.</desc>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<rect x="0" y="0" width="1200" height="646" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="36" y="49" font-size="23" font-weight="700" fill="#007c75" text-anchor="start">05-04</text>
+<text x="138" y="50" font-size="31" font-weight="700" fill="#15263c" text-anchor="start">어느 쪽을 먼저 적용할까?</text>
+<line x1="36" y1="73" x2="1164" y2="73" stroke="#d7e1ea" stroke-width="2"/>
+<text x="1162" y="48" font-size="21" font-weight="500" fill="#52677d" text-anchor="end">점선은 첫 변환 직후</text>
+<line x1="600" y1="96" x2="600" y2="580" stroke="#d7e1ea" stroke-width="2"/>
+<text x="309" y="120" font-size="27" font-weight="700" fill="#235bd3" text-anchor="middle">T × R     회전 후 이동</text>
+<rect x="128" y="150" width="362" height="362" rx="0" fill="#fff" stroke="#b5c6d8" stroke-width="2"/>
+<line x1="128" y1="331" x2="490" y2="331" stroke="#d7e1ea" stroke-width="2"/>
+<line x1="309" y1="150" x2="309" y2="512" stroke="#d7e1ea" stroke-width="2"/>
+<polygon points="399.5,421.5 399.5,240.5 218.5,331" fill="none" fill-opacity="0" stroke="#6a7e94" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polygon points="471.9,421.5 471.9,240.5 290.9,331" fill="#235bd3" fill-opacity="0.15" stroke="#235bd3" stroke-width="4" stroke-linejoin="round"/>
+<line x1="309" y1="331" x2="368.4" y2="331" stroke="#c34a11" stroke-width="4"/>
+<polygon points="381.4,331 369.583,325.581 369.583,336.419" fill="#c34a11" fill-opacity="1" stroke="#c34a11" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="381.4" cy="331" r="7" fill="#c34a11" stroke="white" stroke-width="2"/>
+<circle cx="309" cy="331" r="6" fill="#15263c" stroke="white" stroke-width="2"/>
+<text x="309" y="555" font-size="25" font-weight="700" fill="#235bd3" text-anchor="middle">최종 로컬 원점   (0.4, 0)</text>
+<text x="891" y="120" font-size="27" font-weight="700" fill="#007c75" text-anchor="middle">R × T     이동 후 회전</text>
+<rect x="710" y="150" width="362" height="362" rx="0" fill="#fff" stroke="#b5c6d8" stroke-width="2"/>
+<line x1="710" y1="331" x2="1072" y2="331" stroke="#d7e1ea" stroke-width="2"/>
+<line x1="891" y1="150" x2="891" y2="512" stroke="#d7e1ea" stroke-width="2"/>
+<polygon points="872.9,421.5 1053.9,421.5 963.4,240.5" fill="none" fill-opacity="0" stroke="#6a7e94" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polygon points="981.5,349.1 981.5,168.1 800.5,258.6" fill="#007c75" fill-opacity="0.15" stroke="#007c75" stroke-width="4" stroke-linejoin="round"/>
+<path d="M 963.4,331 A 72.4 72.4 0 0 0 891,258.6" stroke="#c34a11" stroke-width="4" fill="none"/>
+<polygon points="891,258.6 905,254.6 904,265.6" fill="#c34a11" fill-opacity="1" stroke="#c34a11" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="963.4" cy="331" r="7" fill="#fff" stroke="white" stroke-width="2"/>
+<circle cx="963.4" cy="331" r="6" stroke="#c34a11" fill="white" stroke-width="3"/>
+<circle cx="891" cy="258.6" r="7" fill="#c34a11" stroke="white" stroke-width="2"/>
+<circle cx="891" cy="331" r="6" fill="#15263c" stroke="white" stroke-width="2"/>
+<text x="891" y="555" font-size="25" font-weight="700" fill="#007c75" text-anchor="middle">최종 로컬 원점   (0, 0.4)</text>
+<circle cx="376" cy="605" r="7" fill="#15263c" stroke="white" stroke-width="2"/>
+<text x="392" y="613" font-size="22" font-weight="500" fill="#15263c" text-anchor="start">월드 원점</text>
+<circle cx="600" cy="605" r="7" fill="#c34a11" stroke="white" stroke-width="2"/>
+<text x="616" y="613" font-size="22" font-weight="500" fill="#15263c" text-anchor="start">로컬 원점의 이동 경로</text>
+</g>
+</svg>

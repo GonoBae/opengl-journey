@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-labelledby="title desc">
+<title id="title">05-04 · 90°에서 보이던 꼭짓점이 30°에서 잘리는 이유</title>
+<desc id="desc">오른쪽 아래 꼭짓점 P는 원점 주위의 원호를 따라 움직인다. 30도일 때 X 좌표가 1.029로 오른쪽 경계를 넘는다.</desc>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<rect x="0" y="0" width="1200" height="570" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="36" y="49" font-size="23" font-weight="700" fill="#007c75" text-anchor="start">05-04</text>
+<text x="138" y="50" font-size="31" font-weight="700" fill="#15263c" text-anchor="start">90°에서 보이던 꼭짓점이 30°에서 잘리는 이유</text>
+<line x1="36" y1="73" x2="1164" y2="73" stroke="#d7e1ea" stroke-width="2"/>
+<text x="1162" y="48" font-size="21" font-weight="500" fill="#52677d" text-anchor="end">화면 범위   −1 ≤ x, y ≤ 1</text>
+<text x="219" y="119" font-size="28" font-weight="700" fill="#007c75" text-anchor="middle">0°</text>
+<rect x="70" y="154" width="298" height="298" rx="0" fill="#fff" stroke="#b5c6d8" stroke-width="2"/>
+<line x1="70" y1="303" x2="368" y2="303" stroke="#d7e1ea" stroke-width="2"/>
+<line x1="219" y1="154" x2="219" y2="452" stroke="#d7e1ea" stroke-width="2"/>
+<defs><clipPath id="area0"><rect x="70" y="154" width="298" height="298" rx="0" fill="#fff" stroke="none" stroke-width="2"/></clipPath></defs>
+<path d="M 353.1,377.5 A 153.405 153.405 0 0 0 293.5,168.9" stroke="#c34a11" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
+<g clip-path="url(#area0)">
+<polygon points="204.1,377.5 353.1,377.5 278.6,228.5" fill="#235bd3" fill-opacity="0.15" stroke="#235bd3" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<line x1="219" y1="303" x2="353.1" y2="377.5" stroke="#c34a11" stroke-width="2"/>
+<circle cx="219" cy="303" r="5" fill="#15263c" stroke="white" stroke-width="2"/>
+<line x1="368" y1="154" x2="368" y2="452" stroke="#52677d" stroke-width="2"/>
+<circle cx="353.1" cy="377.5" r="5" fill="#c34a11" stroke="white" stroke-width="2"/>
+<text x="328" y="402" font-size="20" font-weight="700" fill="#c34a11" text-anchor="start">P</text>
+<text x="219" y="495" font-size="23" font-weight="600" fill="#15263c" text-anchor="middle">P  (0.900, −0.500)</text>
+<text x="219" y="534" font-size="24" font-weight="700" fill="#007c75" text-anchor="middle">이동 직후</text>
+<text x="600" y="119" font-size="28" font-weight="700" fill="#c34a11" text-anchor="middle">30°</text>
+<rect x="451" y="154" width="298" height="298" rx="0" fill="#fff" stroke="#b5c6d8" stroke-width="2"/>
+<line x1="451" y1="303" x2="749" y2="303" stroke="#d7e1ea" stroke-width="2"/>
+<line x1="600" y1="154" x2="600" y2="452" stroke="#d7e1ea" stroke-width="2"/>
+<defs><clipPath id="area30"><rect x="451" y="154" width="298" height="298" rx="0" fill="#fff" stroke="none" stroke-width="2"/></clipPath></defs>
+<path d="M 734.1,377.5 A 153.405 153.405 0 0 0 674.5,168.9" stroke="#c34a11" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
+<g clip-path="url(#area30)">
+<polygon points="624.346,374.969 753.384,300.469 614.365,208.681" fill="#235bd3" fill-opacity="0.15" stroke="#235bd3" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<line x1="600" y1="303" x2="753.384" y2="300.469" stroke="#c34a11" stroke-width="2"/>
+<circle cx="600" cy="303" r="5" fill="#15263c" stroke="white" stroke-width="2"/>
+<line x1="749" y1="154" x2="749" y2="452" stroke="#52677d" stroke-width="2"/>
+<circle cx="753.384" cy="300.469" r="5" fill="#c34a11" stroke="white" stroke-width="2"/>
+<text x="764.384" y="291.469" font-size="20" font-weight="700" fill="#c34a11" text-anchor="start">P</text>
+<text x="600" y="495" font-size="23" font-weight="600" fill="#15263c" text-anchor="middle">P  (1.029, 0.017)</text>
+<text x="600" y="534" font-size="24" font-weight="700" fill="#c34a11" text-anchor="middle">오른쪽 끝이 잘림</text>
+<text x="981" y="119" font-size="28" font-weight="700" fill="#007c75" text-anchor="middle">90°</text>
+<rect x="832" y="154" width="298" height="298" rx="0" fill="#fff" stroke="#b5c6d8" stroke-width="2"/>
+<line x1="832" y1="303" x2="1130" y2="303" stroke="#d7e1ea" stroke-width="2"/>
+<line x1="981" y1="154" x2="981" y2="452" stroke="#d7e1ea" stroke-width="2"/>
+<defs><clipPath id="area90"><rect x="832" y="154" width="298" height="298" rx="0" fill="#fff" stroke="none" stroke-width="2"/></clipPath></defs>
+<path d="M 1115.1,377.5 A 153.405 153.405 0 0 0 1055.5,168.9" stroke="#c34a11" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
+<g clip-path="url(#area90)">
+<polygon points="1055.5,317.9 1055.5,168.9 906.5,243.4" fill="#235bd3" fill-opacity="0.15" stroke="#235bd3" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<line x1="981" y1="303" x2="1055.5" y2="168.9" stroke="#c34a11" stroke-width="2"/>
+<circle cx="981" cy="303" r="5" fill="#15263c" stroke="white" stroke-width="2"/>
+<line x1="1130" y1="154" x2="1130" y2="452" stroke="#52677d" stroke-width="2"/>
+<circle cx="1055.5" cy="168.9" r="5" fill="#c34a11" stroke="white" stroke-width="2"/>
+<text x="1039" y="142" font-size="20" font-weight="700" fill="#c34a11" text-anchor="start">P</text>
+<text x="981" y="495" font-size="23" font-weight="600" fill="#15263c" text-anchor="middle">P  (0.500, 0.900)</text>
+<text x="981" y="534" font-size="24" font-weight="700" fill="#007c75" text-anchor="middle">화면 안으로 돌아옴</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
+<title id="title">05-03 · 배율에 따라 달라지는 크기와 방향</title>
+<desc id="desc">회색 점은 오른쪽 아래 정점이다. 세로 배율이 음수이면 이 점이 X축 위쪽으로 이동한다.</desc>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<rect x="0" y="0" width="1200" height="610" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
+<text x="36" y="49" font-size="23" font-weight="700" fill="#007c75" text-anchor="start">05-03</text>
+<text x="138" y="50" font-size="31" font-weight="700" fill="#15263c" text-anchor="start">배율에 따라 달라지는 크기와 방향</text>
+<line x1="36" y1="73" x2="1164" y2="73" stroke="#d7e1ea" stroke-width="2"/>
+<text x="1162" y="48" font-size="21" font-weight="500" fill="#52677d" text-anchor="end">점선은 원본</text>
+<text x="218" y="118" font-size="26" font-weight="700" fill="#235bd3" text-anchor="middle">균일 확대</text>
+<rect x="71" y="154" width="294" height="294" rx="0" fill="#fff" stroke="#b5c6d8" stroke-width="2"/>
+<line x1="71" y1="301" x2="365" y2="301" stroke="#d7e1ea" stroke-width="2"/>
+<line x1="218" y1="154" x2="218" y2="448" stroke="#d7e1ea" stroke-width="2"/>
+<polygon points="144.5,374.5 291.5,374.5 218,227.5" fill="none" fill-opacity="0" stroke="#6a7e94" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polygon points="107.75,411.25 328.25,411.25 218,190.75" fill="#235bd3" fill-opacity="0.15" stroke="#235bd3" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="291.5" cy="374.5" r="5" fill="#52677d" stroke="white" stroke-width="2"/>
+<circle cx="328.25" cy="411.25" r="7" fill="#235bd3" stroke="white" stroke-width="2"/>
+<text x="218" y="489" font-size="23" font-weight="600" fill="#15263c" text-anchor="middle">X × 1.5      Y × 1.5</text>
+<text x="218" y="529" font-size="23" font-weight="600" fill="#235bd3" text-anchor="middle">P′  (0.75, −0.75)</text>
+<text x="600" y="118" font-size="26" font-weight="700" fill="#007c75" text-anchor="middle">비균일 스케일</text>
+<rect x="453" y="154" width="294" height="294" rx="0" fill="#fff" stroke="#b5c6d8" stroke-width="2"/>
+<line x1="453" y1="301" x2="747" y2="301" stroke="#d7e1ea" stroke-width="2"/>
+<line x1="600" y1="154" x2="600" y2="448" stroke="#d7e1ea" stroke-width="2"/>
+<polygon points="526.5,374.5 673.5,374.5 600,227.5" fill="none" fill-opacity="0" stroke="#6a7e94" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polygon points="489.75,337.75 710.25,337.75 600,264.25" fill="#007c75" fill-opacity="0.15" stroke="#007c75" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="673.5" cy="374.5" r="5" fill="#52677d" stroke="white" stroke-width="2"/>
+<circle cx="710.25" cy="337.75" r="7" fill="#007c75" stroke="white" stroke-width="2"/>
+<text x="600" y="489" font-size="23" font-weight="600" fill="#15263c" text-anchor="middle">X × 1.5      Y × 0.5</text>
+<text x="600" y="529" font-size="23" font-weight="600" fill="#007c75" text-anchor="middle">P′  (0.75, −0.25)</text>
+<text x="982" y="118" font-size="26" font-weight="700" fill="#c34a11" text-anchor="middle">상하 반전</text>
+<rect x="835" y="154" width="294" height="294" rx="0" fill="#fff" stroke="#b5c6d8" stroke-width="2"/>
+<line x1="835" y1="301" x2="1129" y2="301" stroke="#d7e1ea" stroke-width="2"/>
+<line x1="982" y1="154" x2="982" y2="448" stroke="#d7e1ea" stroke-width="2"/>
+<polygon points="908.5,374.5 1055.5,374.5 982,227.5" fill="none" fill-opacity="0" stroke="#6a7e94" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polygon points="908.5,227.5 1055.5,227.5 982,374.5" fill="#c34a11" fill-opacity="0.15" stroke="#c34a11" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="1055.5" cy="374.5" r="5" fill="#52677d" stroke="white" stroke-width="2"/>
+<circle cx="1055.5" cy="227.5" r="7" fill="#c34a11" stroke="white" stroke-width="2"/>
+<text x="982" y="489" font-size="23" font-weight="600" fill="#15263c" text-anchor="middle">X × 1      Y × −1</text>
+<text x="982" y="529" font-size="23" font-weight="600" fill="#c34a11" text-anchor="middle">P′  (0.5, 0.5)</text>
+<text x="600" y="579" font-size="22" font-weight="500" fill="#52677d" text-anchor="middle">회색 점 P (0.5, −0.5)와 변환 후의 점 P′를 비교한다.</text>
+</g>
+</svg>
