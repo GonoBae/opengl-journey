@@ -36,12 +36,27 @@ int main()
             // in ~ -> 셰이더로 들어오는 값
             layout(location = 0) in vec3 position;
             uniform mat4 model;
+
+            flat out vec3 faceColor;
+
+            const vec3 colors[6] = vec3[6](
+                vec3(1.0, 0.2, 0.2), // 앞
+                vec3(0.2, 0.8, 0.3), // 뒤
+                vec3(0.2, 0.5, 1.0), // 왼
+                vec3(1.0, 0.5, 0.1), // 오
+                vec3(1.0, 0.9, 0.2), // 위
+                vec3(0.7, 0.3, 1.0) // 아래
+            );
+
             void main()
             {
                 // 네 번째 값은 w 이고, 1.0으로 고정
                 // gl_position은 OpenGL이 정점의 위치를 받아 가는 내장 출력
                 // gl_Position = vec4(position + offset, 1.0);
 
+                int faceIndex = gl_VertexID / 6;
+                faceColor = colors[faceIndex];
+                
                 gl_Position = model * vec4(position, 1.0);
             }
         )";
@@ -49,27 +64,48 @@ int main()
         const char *fragmentSource = R"(
             #version 330 core
 
+            flat in vec3 faceColor;
+
             // color라는 이름으로 출력하겠다
             // 여기서 설정한 색으로 출력됨
             out vec4 color;
             void main()
             {
-                color = vec4(1.0, 0.0, 0.0, 1.0);
+                color = vec4(faceColor, 1.0);
             }
         )";
         ShaderProgram shader(vertexSource, fragmentSource);
 
         glm::mat4 model(1.0f);
-        
-        model = glm::rotate(model, glm::radians(90.0f), glm::vec3(0.0f, 0.0f, 1.0f));
-        model = glm::translate(model, glm::vec3(0.4f, 0.0f, 0.0f));
-        
+        model = glm::rotate(model, glm::radians(25.0f), glm::vec3(1, 0, 0));
+        model = glm::rotate(model, glm::radians(35.0f), glm::vec3(0, 1, 0));
         shader.SetMat4("model", model);
 
+        constexpr float h = 0.5f;
         const float vertices[] = {
-            -.5f, -.5f, .0f,
-            .5f, -.5f, .0f,
-            .0f, .5f, .0f
+            // 앞면 (+Z)
+            -h, -h, h, h, -h, h, h, h, h,
+            -h, -h, h, h, h, h, -h, h, h,
+
+            // 뒷면 (-Z)
+            h, -h, -h, -h, -h, -h, -h, h, -h,
+            h, -h, -h, -h, h, -h, h, h, -h,
+
+            // 왼쪽 (-X)
+            -h, -h, -h, -h, -h, h, -h, h, h,
+            -h, -h, -h, -h, h, h, -h, h, -h,
+
+            // 오른쪽 (+X)
+            h, -h, h, h, -h, -h, h, h, -h,
+            h, -h, h, h, h, -h, h, h, h,
+
+            // 윗면 (+Y)
+            -h, h, h, h, h, h, h, h, -h,
+            -h, h, h, h, h, -h, -h, h, -h,
+
+            // 아랫면 (-Y)
+            -h, -h, -h, h, -h, -h, h, -h, h,
+            -h, -h, -h, h, -h, h, -h, -h, h
         };
 
         Mesh mesh(vertices, sizeof(vertices));
@@ -77,10 +113,13 @@ int main()
         Renderer renderer;
 
         renderer.setClearColor(0.1f, 0.2f, 0.3f, 0.1f);
+
+        glPolygonMode(GL_FRONT_AND_BACK, GL_FILL);
+        glEnable(GL_CULL_FACE);
         while (!window.shouldClose())
         {
             renderer.clear();
-            renderer.drawTriangle(shader, mesh);
+            renderer.drawMesh(shader, mesh);
             window.swapBuffers();
             glfwWaitEvents();
         }

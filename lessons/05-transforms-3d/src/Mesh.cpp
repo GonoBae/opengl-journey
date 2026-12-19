@@ -2,6 +2,10 @@
 
 Mesh::Mesh(const float *vertices, GLsizeiptr byteSize)
 {
+    // 정점 하나 (x, y, z)
+    constexpr GLsizei stride = 3 * sizeof(float);
+    vertexCount = static_cast<GLsizei>(byteSize / stride);
+
     glGenVertexArrays(1, &vao);
     glGenBuffers(1, &vbo);
 
@@ -18,7 +22,7 @@ Mesh::Mesh(const float *vertices, GLsizeiptr byteSize)
     // 0(nullptr)부터 float 3개를 좌표 하나에 읽기
     // GL_FALSE: normalized를 끄는 값
     // 0: 이 좌표를 정점 셰이더의 몇 번 입력으로 보낼지
-    glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 3 * sizeof(float), nullptr);
+    glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, stride, nullptr);
     glEnableVertexAttribArray(0);
 
     // 현재 vao 선택을 해제
@@ -35,4 +39,9 @@ void Mesh::bind() const
 {
     // 다시 vao를 선택
     glBindVertexArray(vao);
+}
+
+GLsizei Mesh::getVertexCount() const
+{
+    return vertexCount;
 }
