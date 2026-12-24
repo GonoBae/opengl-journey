@@ -15,6 +15,7 @@ public:
 
     bool shouldClose() const;
     void swapBuffers() const;
+    void getFramebufferSize(int& width, int& height) const;
 
 private:
     GLFWwindow* handle = nullptr;

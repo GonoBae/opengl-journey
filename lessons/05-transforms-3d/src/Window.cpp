@@ -38,3 +38,8 @@ void Window::swapBuffers() const
 {
     glfwSwapBuffers(handle);
 }
+
+void Window::getFramebufferSize(int &width, int &height) const
+{
+    glfwGetFramebufferSize(handle, &width, &height);
+}
