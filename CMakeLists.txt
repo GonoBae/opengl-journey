@@ -16,6 +16,7 @@ set(AVAILABLE_LESSONS
     "03-triangle-shaders"
     "04-renderer-structure"
     "05-transforms-3d"
+    "06-camera-input"
 )
 set_property(               # 설정해라
     CACHE LESSON            # 캐시 변수 LESSON

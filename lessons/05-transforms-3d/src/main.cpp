@@ -22,7 +22,7 @@ int main()
     int exitCode = 0;
     try // 여기서 ~Window() 호출되어 창을 정리
     {
-        Window window(800, 800, "04 Renderer Structure");
+        Window window(800, 800, "05 transform 3d");
 
         if (!gladLoadGL(glfwGetProcAddress))
         {
