@@ -7,7 +7,23 @@ ROOT = Path(__file__).resolve().parents[2]
 INK, MUTED, LINE = '#15263c', '#586b80', '#d7e1ea'
 BLUE, TEAL, ORANGE, RED = '#2563eb', '#008b83', '#d18b16', '#e34a52'
 PALE, BG = '#edf4fc', '#f7f9fc'
-SLUGS = ['00-setup', '01-window-context', '02-color-buffers', '03-triangle-shaders', '04-renderer-structure', '05-transforms-3d', '06-camera-input', '07-image-workshop', '08-mesh-workshop', '09-material-lighting', '10-assets-scenes', '11-rendering-effects', '12-animation-particles', '13-performance', '14-qt-editor']
+SLUGS = [
+    '00-setup',
+    '01-window-context',
+    '02-color-buffers',
+    '03-triangle-shaders',
+    '04-renderer-structure',
+    '05-transforms-3d',
+    '06-camera-input',
+    '07-qt-editor',
+    '08-assets-scenes',
+    '09-mesh-workshop',
+    '10-image-workshop',
+    '11-material-lighting',
+    '12-rendering-effects',
+    '13-animation-particles',
+    '14-performance',
+]
 
 class Diagram:
     def __init__(self, number, title, subtitle):
@@ -119,7 +135,7 @@ def buffers():
     d.save(2)
 
 def triangle():
-    d=Diagram(3,'정점 세 개가 삼각형이 되기까지','CPU에서 데이터를 준비하고 GPU의 파이프라인으로 그린다 · 예정 단계')
+    d=Diagram(3,'정점 세 개가 삼각형이 되기까지','CPU에서 데이터를 준비하고 GPU의 파이프라인으로 그린다')
     xs=[56,394,732,1070]
     for x,title in zip(xs,['정점 데이터','정점 셰이더','래스터화','프래그먼트 셰이더']):
         d.rect(x,225,274,313,'white',LINE,16); d.text(x+20,266,title,25,INK,True)
@@ -174,7 +190,7 @@ def transforms():
     d.save(5)
 
 def camera():
-    d=Diagram(6,'카메라는 장면을 바라보는 기준이다','시점과 이동 속도를 분리해서 생각하기 · 예정 단계')
+    d=Diagram(6,'카메라는 장면을 바라보는 기준이다','자유 시점에서 보는 방향과 이동 속도')
     d.rect(56,225,600,454,'white',LINE,16)
     d.text(80,268,'위에서 본 카메라와 시야',26,INK,True)
     d.poly([(355,600),(160,320),(550,320)],'#e1f1ef',TEAL,3)
@@ -193,7 +209,7 @@ def camera():
     d.save(6)
 
 def material():
-    d=Diagram(9,'형상, 표면, 빛을 따로 생각한다','같은 Mesh라도 Material과 Light에 따라 다른 결과가 된다 · 예정 단계')
+    d=Diagram(11,'형상, 표면, 빛을 따로 생각한다','같은 Mesh라도 Material과 Light에 따라 다른 결과가 된다 · 예정 단계')
     for x,title in [(56,'MESH'),(501,'MATERIAL'),(946,'LIGHT')]:
         d.rect(x,226,398,366,'white',LINE,16);d.text(x+24,272,title,26,INK,True)
     d.cube(169,368,126,BLUE,False)
@@ -211,15 +227,15 @@ def material():
     for x,s in [(80,'정점 · 인덱스 · 법선 · UV'),(525,'색 · 텍스처 · 표면 속성'),(970,'방향 · 색 · 세기')]:d.text(x,559,s,22,MUTED)
     d.text(700,667,'형상 + 표면 + 빛 → 셰이더가 최종 색 계산',29,TEAL,True,'middle')
     d.footer('법선과 빛 방향은 같은 좌표계에서 계산한다. UV는 표면을 텍스처 위치에 연결한다.')
-    d.save(9)
+    d.save(11)
 
 def editor():
-    d=Diagram(14,'렌더러에 편집 도구를 붙인다','목표 화면의 개념도 · 아직 구현되지 않은 Qt 단계')
+    d=Diagram(7,'Qt 에디터에서 장면을 편집한다','목표 화면의 개념도 · 아직 구현되지 않은 Qt 단계')
     d.rect(56,220,1288,378,'white',LINE,14)
     d.rect(56,220,1288,44,INK)
     d.text(80,250,'OpenGL Journey Editor — 목표 레이아웃',22,'white')
     d.rect(70,279,237,303,PALE)
-    d.text(89,317,'물체 목록',23,INK,True)
+    d.text(89,317,'Outliner',23,INK,True)
     d.rect(82,340,211,47,'#bfdbfe',rx=8);d.text(98,371,'Cube 01',22,BLUE,True)
     d.text(98,418,'Camera',21,MUTED);d.text(98,462,'Light',21,MUTED)
     d.rect(323,279,633,303,'#e6eef3')
@@ -227,17 +243,17 @@ def editor():
     for y in range(400,580,30):d.line(338,y,943,y,'#c4d4df',1)
     d.cube(582,389,105)
     d.rect(972,279,357,303,PALE)
-    d.text(993,317,'Transform',23,INK,True)
+    d.text(993,317,'Details · Transform',23,INK,True)
     for y,label in [(369,'Position   X  0   Y  0   Z  0'),(426,'Rotation   X  0   Y  0   Z  0'),(483,'Scale       X  1   Y  1   Z  1')]:
         d.rect(987,y-28,327,43,'white',LINE,5);d.text(998,y,label,20,MUTED)
     d.text(90,667,'속성 변경',26,BLUE,True);d.arrow(260,659,424,659)
     d.text(450,667,'장면 데이터',26,TEAL,True);d.arrow(648,659,840,659,TEAL)
     d.text(868,667,'update → paintGL',26,BLUE,True)
     d.footer('Qt가 이벤트 루프와 표시를 관리한다. GLFW의 while 루프와 swap을 위젯 안에 그대로 넣지 않는다.')
-    d.save(14)
+    d.save(7)
 
 def assets():
-    d=Diagram(10,'에셋 하나를 여러 물체가 공유한다','저장할 것은 GPU 번호가 아니라 다시 만들 수 있는 장면 데이터 · 예정 단계')
+    d=Diagram(8,'에셋 하나를 여러 물체가 공유한다','장면을 다시 구성하는 데 필요한 데이터 · 예정 단계')
     d.box(56,225,350,110,'model / texture 파일','상대 경로 또는 에셋 ID')
     d.box(520,225,350,110,'자원 캐시','한 번 불러와 재사용',TEAL)
     d.arrow(410,278,514,278)
@@ -252,9 +268,9 @@ def assets():
     d.box(980,450,364,170,'다음 실행','파일을 읽어 GPU 자원 재생성')
     d.arrow(875,531,975,531)
     d.footer('포인터 주소와 OpenGL 객체 번호는 저장하지 않는다. 재실행하면 달라질 수 있기 때문이다.')
-    d.save(10)
+    d.save(8)
 
 if __name__ == '__main__':
-    for generate in [setup,context,buffers,triangle,structure,transforms,camera,material,editor,assets]:
+    for generate in [setup,context,buffers,triangle,structure,transforms,camera,editor,assets,material]:
         generate()
     print('Generated 10 SVG concept diagrams.')

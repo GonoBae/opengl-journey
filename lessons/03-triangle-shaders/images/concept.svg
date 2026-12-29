@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>03-triangle-shaders</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
 <text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  03</text>
 <text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">정점 세 개가 삼각형이 되기까지</text>
-<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">CPU에서 데이터를 준비하고 GPU의 파이프라인으로 그린다 · 예정 단계</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">CPU에서 데이터를 준비하고 GPU의 파이프라인으로 그린다</text>
 <line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
 <rect x="56" y="225" width="274" height="313" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
 <text x="76" y="266" font-size="25" fill="#15263c" font-weight="700" text-anchor="start">정점 데이터</text>

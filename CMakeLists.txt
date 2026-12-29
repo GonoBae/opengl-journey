@@ -17,6 +17,7 @@ set(AVAILABLE_LESSONS
     "04-renderer-structure"
     "05-transforms-3d"
     "06-camera-input"
+    "07-qt-editor"
 )
 set_property(               # 설정해라
     CACHE LESSON            # 캐시 변수 LESSON
@@ -36,7 +37,7 @@ endif()
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}")
 
 # Hello World 단계에는 GLFW/OpenGL이 필요하지 않습니다.
-if(NOT LESSON STREQUAL "00-setup")
+if(NOT LESSON STREQUAL "00-setup" AND NOT LESSON STREQUAL "07-qt-editor")
     include(FetchContent)
 
     set(GLFW_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img"><title>06-camera-input</title><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect x="0" y="0" width="1400" height="820" rx="0" fill="#f7f9fc" stroke="none" stroke-width="2"/>
 <text x="56" y="51" font-size="18" fill="#008b83" font-weight="700" text-anchor="start">OPENGL JOURNEY  /  06</text>
 <text x="56" y="111" font-size="42" fill="#15263c" font-weight="700" text-anchor="start">카메라는 장면을 바라보는 기준이다</text>
-<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">시점과 이동 속도를 분리해서 생각하기 · 예정 단계</text>
+<text x="56" y="153" font-size="23" fill="#586b80" font-weight="400" text-anchor="start">자유 시점에서 보는 방향과 이동 속도</text>
 <line x1="56" y1="183" x2="1344" y2="183" stroke="#d7e1ea" stroke-width="2"/>
 <rect x="56" y="225" width="600" height="454" rx="16" fill="white" stroke="#d7e1ea" stroke-width="2"/>
 <text x="80" y="268" font-size="26" fill="#15263c" font-weight="700" text-anchor="start">위에서 본 카메라와 시야</text>

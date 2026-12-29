@@ -22,6 +22,17 @@ Window::Window(int width, int height, const char *title)
 
     // 현재 스레드에서 사용할 컨텍스트
     glfwMakeContextCurrent(handle);
+
+    // handle 이 가리키는 GLFWwindow 객체 내부의 userpointer 에 window 객체 주소 저장
+    glfwSetWindowUserPointer(handle, this);
+
+    // xOffset 사용하지 않아서 이름 없음
+    glfwSetScrollCallback(handle, [](GLFWwindow* w, double, double yOffset)
+    {
+        auto* self = static_cast<Window*>(glfwGetWindowUserPointer(w));
+
+        self->scrollY += static_cast<float>(yOffset);
+    });
 }
 
 Window::~Window()
@@ -52,12 +63,14 @@ bool Window::isKeyPressed(int key) const
 
 bool Window::readMouseDelta(float &dx, float &dy)
 {
+    // 입력을 확인할 윈도우, 버튼 == 버튼 상태
     const bool pressed = glfwGetMouseButton(handle, GLFW_MOUSE_BUTTON_RIGHT) == GLFW_PRESS;
 
     if(pressed != mouseCaptured)
     {
         mouseCaptured = pressed;
 
+        // 눌린 상태 -> 커서 숨기기 + 경계 없애기, 반대 -> 커서 보이기
         glfwSetInputMode(handle, GLFW_CURSOR, pressed ? GLFW_CURSOR_DISABLED : GLFW_CURSOR_NORMAL);
 
         glfwGetCursorPos(handle, &lastX, &lastY);
@@ -80,4 +93,13 @@ bool Window::readMouseDelta(float &dx, float &dy)
     lastY = y;
 
     return true;
+}
+
+float Window::consumeScrollY()
+{
+    const float delta = scrollY;
+
+    scrollY = 0.0f;
+
+    return delta;
 }

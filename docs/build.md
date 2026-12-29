@@ -8,11 +8,13 @@
 | --- | --- | --- |
 | VS Code, CMake 3.20 이상, Git | Visual Studio 2022 C++ 도구 | Xcode Command Line Tools |
 
-`LESSON`에는 00~05 중 실행할 과정의 폴더 이름을 지정합니다.
+`LESSON`에는 00~06 중 실행할 과정의 폴더 이름을 지정합니다.
 
-01부터는 창과 컨텍스트를 만드는 GLFW를 사용합니다. 05에서는 행렬 계산에 쓰는 GLM도 필요합니다. CMake가 첫 구성 때 필요한 라이브러리를 다운로드합니다.
+01부터는 창과 컨텍스트를 만드는 GLFW를 사용합니다. 05와 06에서는 행렬 계산에 쓰는 GLM도 필요합니다. CMake가 첫 구성 때 필요한 라이브러리를 다운로드합니다.
 
-아래는 02 예제입니다. 05를 실행하려면 각 명령의 `02-color-buffers`를 모두 `05-transforms-3d`로 바꿉니다.
+아래는 02 예제입니다. 현재 카메라 실습을 실행하려면 각 명령의 `02-color-buffers`를 모두 `06-camera-input`으로 바꿉니다.
+
+07부터는 구현 예정입니다. 00~06을 빌드할 때는 Qt가 필요하지 않습니다.
 
 ## Windows
 
@@ -40,6 +42,7 @@ cmake --build build/macos/02-color-buffers
 
 ## 검증 기록
 
+- 2026-12-29 macOS에서 [06 카메라와 입력](../lessons/06-camera-input/README.md)의 자유 시점 빌드를 확인했습니다. 변경 후 실제 창 조작과 Windows 빌드는 미검증입니다.
 - 2026-12-08 Windows/MSVC에서 00~02 빌드와 00 실행을 확인했습니다. 구조 변경 직후 01과 02의 GUI 동작은 재검증하지 않았습니다.
 - macOS에서 [04 렌더러 구조](../lessons/04-renderer-structure/README.md)와 [05-01 물체 이동](../lessons/05-transforms-3d/README.md)의 빌드·실행을 확인했습니다. 두 예제의 Windows 빌드·실행은 미검증입니다.
 

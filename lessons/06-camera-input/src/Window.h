@@ -20,10 +20,14 @@ public:
     bool isKeyPressed(int key) const;
     bool readMouseDelta(float& dx, float& dy);
 
+    float consumeScrollY();
+
 private:
     GLFWwindow* handle = nullptr;
     bool mouseCaptured = false;
     double lastX = 0.0;
     double lastY = 0.0;
+
+    float scrollY = 0.0f;
 
 };

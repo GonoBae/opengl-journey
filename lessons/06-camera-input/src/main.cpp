@@ -10,6 +10,7 @@
 #include "ShaderProgram.h"
 #include "Mesh.h"
 #include "Renderer.h"
+#include "Camera.h"
 
 int main()
 {
@@ -82,14 +83,7 @@ int main()
         glm::mat4 model(1.0f);
         shader.SetMat4("model", model);
 
-        glm::vec3 cameraPosition(0.0f, 0.0f, 6.0f);
-        glm::vec3 cameraFront(0.0f, 0.0f, -1.0f);
-        const glm::vec3 cameraUp(0.0f, 1.0f, 0.0f);
-
-        float yaw = -90.0f;
-        float pitch = 0.0f;
-
-        constexpr float sensitivity = 0.1f;
+        Camera camera;
 
         // 프레임당 이동 거리
         constexpr float moveSpeed = 0.6f;
@@ -152,67 +146,41 @@ int main()
             previousTime = currentTime;
 
             const float moveStep = moveSpeed * deltaTime;
+            const float scroll = window.consumeScrollY();
+            camera.zoom(scroll * 2.0f);
 
             float dx, dy;
 
+            // 마우스가 프레임 당 얼마나 이동했는지
             if(window.readMouseDelta(dx, dy))
             {
-                yaw += dx * sensitivity;
-                pitch += dy * sensitivity;
-
-                pitch = glm::clamp(pitch, -89.0f, 89.0f);
-
-                const float y = glm::radians(yaw);
-                const float p = glm::radians(pitch);
-
-                cameraFront = glm::normalize(glm::vec3(
-                    glm::cos(y) * glm::cos(p),
-                    glm::sin(p),
-                    glm::sin(y) * glm::cos(p)
-                ));
+                camera.rotate(dx, dy);
             }
-
-            const glm::vec3 cameraRight = glm::normalize(
-                glm::cross(cameraFront, cameraUp)
-            );
 
             if(window.isKeyPressed(GLFW_KEY_A))
             {
-                cameraPosition -= cameraRight * moveStep;
+                camera.moveRight(-moveStep);
             }
             if(window.isKeyPressed(GLFW_KEY_D))
             {
-                cameraPosition += cameraRight * moveStep;
+                camera.moveRight(moveStep);
             }
             if(window.isKeyPressed(GLFW_KEY_W))
             {
-                cameraPosition += cameraFront * moveStep;
+                camera.moveForward(moveStep);
             }
             if(window.isKeyPressed(GLFW_KEY_S))
             {
-                cameraPosition -= cameraFront * moveStep;
+                camera.moveForward(-moveStep);
             }
 
-            const glm::mat4 view = glm::lookAt(
-                cameraPosition,
-                cameraPosition + cameraFront,   // 바라보는 방향을 유지하기 위해
-                cameraUp
-            );
-
-            shader.SetMat4("view", view);
+            shader.SetMat4("view", camera.getViewMatrix());
 
             glViewport(0, 0, width, height);
 
             const float aspect = static_cast<float>(width) / height;
-
-            const glm::mat4 projection = glm::perspective(
-                glm::radians(45.0f),
-                aspect,
-                0.1f,
-                100.0f
-            );
             
-            shader.SetMat4("projection", projection);
+            shader.SetMat4("projection", camera.getProjectionMatrix(aspect));
 
             renderer.clear();
             renderer.drawMesh(shader, mesh);

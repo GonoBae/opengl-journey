@@ -16,6 +16,7 @@ add_executable(opengl_journey
     src/ShaderProgram.cpp
     src/Mesh.cpp
     src/Renderer.cpp
+    src/Camera.cpp
 )
 target_link_libraries(opengl_journey
     PRIVATE

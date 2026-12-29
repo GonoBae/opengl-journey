@@ -1,7 +1,17 @@
 {
     "cmake.enableLanguageServices": true,
+
+    "C_Cpp.intelliSenseEngine": "disabled",
+
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}/build/macos/07-qt-editor"
+    ],
+
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/macos/07-qt-editor/compile_commands.json",
+
     "C_Cpp.files.exclude": {
         "**/lessons/04-renderer-structure": true,
-        "**/lessons/05-transform-3d": true
+        "**/lessons/05-transform-3d": true,
+        "**/lessons/06-camera-input": true,
     }
 }
