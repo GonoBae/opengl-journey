@@ -1,5 +1,8 @@
 #include "Viewport.h"
-#include <OpenGL/gl.h>
+#include "OpenGLLoader.h"
+
+#include <QOpenGLContext>
+#include <QDebug>
 
 
 Viewport::Viewport(QWidget* parent)
@@ -8,7 +11,22 @@ Viewport::Viewport(QWidget* parent)
 }
 
 void Viewport::initializeGL() {
-    initializeOpenGLFunctions();   
+    initializeOpenGLFunctions();
+
+    // 람다 생성, 동작 X
+    auto getProcAddress = [](const char* name)
+    {
+        return QOpenGLContext::currentContext()->getProcAddress(name);
+    };
+
+    // 람다 함수 포인터 전달
+    if(!loadOpenGL(getProcAddress))
+    {
+        qWarning() << "GLAD failed: OpenGL 3.3 required";
+        return;
+    }
+
+    qInfo() << "GLAD ready" << context()->format().version();
 }
 
 void Viewport::paintGL() {
